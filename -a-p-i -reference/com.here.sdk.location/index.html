@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference</title>
+    <link href="../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script>
+<script type="text/javascript" src="../../scripts/symbol-parameters-wrapper_deferred.js" defer></script>
+<link rel="stylesheet" href="../../styles/here-overrides.css">
+<meta name="copyright" content="© 2026 HERE Europe B.V."><meta name="html_title" content="HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference"><meta name="DC.Document.Id" content="b1ec8374-2ef4-49d2-a4af-83c40e23ad13"><meta name="DC.Document.Name" content="HERE SDK for Android - API Reference - Release(Kotlin) - API Reference"><meta name="DC.Product.Name" content="HERE SDK for Android - API Reference - Release(Kotlin)"><meta name="DC.Product.Version" content="4.29.0.0"><meta name="DC.Creation.Date" content="2026-12-18T14:40:04+00:00"></head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../index.html">
+                    API Reference
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    API Reference
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu">
+<nav class="here-package-index" aria-labelledby="here-package-index-title">
+  <h2 id="here-package-index-title" class="here-package-index__title">Packages</h2>
+  <ul class="here-package-index__list">
+      <li><a href="../../-a-p-i%20-reference/com.here/index.html">com.here</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.animation/index.html">com.here.sdk.animation</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.core/index.html">com.here.sdk.core</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.core.engine/index.html">com.here.sdk.core.engine</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.core.errors/index.html">com.here.sdk.core.errors</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.core.threading/index.html">com.here.sdk.core.threading</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.electronichorizon/index.html">com.here.sdk.electronichorizon</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.engine/index.html">com.here.sdk.engine</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.ev/index.html">com.here.sdk.ev</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.gestures/index.html">com.here.sdk.gestures</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.location/index.html">com.here.sdk.location</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.mapdata/index.html">com.here.sdk.mapdata</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.mapdata.ocm/index.html">com.here.sdk.mapdata.ocm</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.maploader/index.html">com.here.sdk.maploader</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.maploader.remote.connection/index.html">com.here.sdk.maploader.remote.connection</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.mapmatcher/index.html">com.here.sdk.mapmatcher</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.mapview/index.html">com.here.sdk.mapview</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.mapview.datasource/index.html">com.here.sdk.mapview.datasource</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.mapview.mapobject/index.html">com.here.sdk.mapview.mapobject</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.navigation/index.html">com.here.sdk.navigation</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.prefetcher/index.html">com.here.sdk.prefetcher</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.routing/index.html">com.here.sdk.routing</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.search/index.html">com.here.sdk.search</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.traffic/index.html">com.here.sdk.traffic</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.trafficawarenavigation/index.html">com.here.sdk.trafficawarenavigation</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.trafficbroadcast/index.html">com.here.sdk.trafficbroadcast</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.transport/index.html">com.here.sdk.transport</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.venue/index.html">com.here.sdk.venue</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.venue.control/index.html">com.here.sdk.venue.control</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.venue.data/index.html">com.here.sdk.venue.data</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.venue.routing/index.html">com.here.sdk.venue.routing</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.venue.service/index.html">com.here.sdk.venue.service</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.venue.style/index.html">com.here.sdk.venue.style</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.sdk.warner/index.html">com.here.sdk.warner</a></li>
+      <li><a href="../../-a-p-i%20-reference/com.here.time/index.html">com.here.time</a></li>
+  </ul>
+</nav>
+</div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="package" id="content" pageids="API Reference::com.here.sdk.location////PointingToDeclaration//1617540583">
+  <div class="breadcrumbs"><a href="../../index.html">API Reference</a><span class="delimiter">/</span><span class="current">com.here.sdk.location</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="">Types</h2>
+        <div class="table"><a data-name="-844627453%2FClasslikes%2F1617540583" anchor-label="AbstractLocationEngine" id="-844627453%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-abstract-location-engine/index.html"><span>Abstract</span><wbr></wbr><span>Location</span><wbr></wbr><span><span>Engine</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-844627453%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">class </span><a href="-abstract-location-engine/index.html">AbstractLocationEngine</a> : <a href="-location-engine-base/index.html">LocationEngineBase</a>, <span data-unresolved-link="com.here.sdk.location/AppConfigListener///PointingToDeclaration/">AppConfigListener</span></div><div class="brief ">This abstract base class handles location updates received according to the desired  or <a href="-location-options/index.html">com.here.sdk.location.LocationOptions</a>.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="171205389%2FClasslikes%2F1617540583" anchor-label="CellularPositioningOptions" id="171205389%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-cellular-positioning-options/index.html"><span>Cellular</span><wbr></wbr><span>Positioning</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="171205389%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-cellular-positioning-options/index.html">CellularPositioningOptions</a></div><div class="brief "><p class="paragraph">Cellular positioning options.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1712025045%2FClasslikes%2F1617540583" anchor-label="ConfirmationStatus" id="1712025045%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-confirmation-status/index.html"><span>Confirmation</span><wbr></wbr><span><span>Status</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1712025045%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-confirmation-status/index.html">ConfirmationStatus</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-confirmation-status/index.html">ConfirmationStatus</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Confirmation action specific status codes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="355551022%2FClasslikes%2F1617540583" anchor-label="LocationAccuracy" id="355551022%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-accuracy/index.html"><span>Location</span><wbr></wbr><span><span>Accuracy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="355551022%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-location-accuracy/index.html">LocationAccuracy</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-location-accuracy/index.html">LocationAccuracy</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Indicates the desired location accuracy, however the actual accuracy is not guaranteed. When requesting high-accuracy locations, the initial update delivered by the LocationEngine may not have the requested accuracy. Requesting higher accuracy location updates usually means higher power consumption, therefore you should use the lowest accuracy suitable for your use case to preserve the device battery.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1535387771%2FClasslikes%2F1617540583" anchor-label="LocationEngine" id="-1535387771%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-engine/index.html"><span>Location</span><wbr></wbr><span><span>Engine</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1535387771%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">class </span><a href="-location-engine/index.html">LocationEngine</a> : <a href="-abstract-location-engine/index.html">AbstractLocationEngine</a></div><div class="brief ">LocationEngine to access location related service with official released functionality.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1919423412%2FClasslikes%2F1617540583" anchor-label="LocationEngineBase" id="1919423412%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-engine-base/index.html"><span>Location</span><wbr></wbr><span>Engine</span><wbr></wbr><span><span>Base</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1919423412%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-location-engine-base/index.html">LocationEngineBase</a></div><div class="brief "><p class="paragraph">Public interface that describes the behaviour of <code class="lang-kotlin">LocationEngine</code>. Implementation is platform-specific.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-175954765%2FClasslikes%2F1617540583" anchor-label="LocationEngineStatus" id="-175954765%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-engine-status/index.html"><span>Location</span><wbr></wbr><span>Engine</span><wbr></wbr><span><span>Status</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-175954765%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-location-engine-status/index.html">LocationEngineStatus</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-location-engine-status/index.html">LocationEngineStatus</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Indicates the status of the LocationEngine.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-645932699%2FClasslikes%2F1617540583" anchor-label="LocationFeature" id="-645932699%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-feature/index.html"><span>Location</span><wbr></wbr><span><span>Feature</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-645932699%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-location-feature/index.html">LocationFeature</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-location-feature/index.html">LocationFeature</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Location features supported by HERE positioning.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-118669298%2FClasslikes%2F1617540583" anchor-label="LocationIssueListener" id="-118669298%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-issue-listener/index.html"><span>Location</span><wbr></wbr><span>Issue</span><wbr></wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-118669298%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">fun </span><span class="token keyword">interface </span><a href="-location-issue-listener/index.html">LocationIssueListener</a></div><div class="brief "><p class="paragraph">interface receiving notifications when the set of currently active location issues changes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1208412360%2FClasslikes%2F1617540583" anchor-label="LocationIssueType" id="1208412360%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-issue-type/index.html"><span>Location</span><wbr></wbr><span>Issue</span><wbr></wbr><span><span>Type</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1208412360%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-location-issue-type/index.html">LocationIssueType</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-location-issue-type/index.html">LocationIssueType</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Represents specific issues affecting location retrieval quality, availability, or functionality.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1598864061%2FClasslikes%2F1617540583" anchor-label="LocationOptions" id="1598864061%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-options/index.html"><span>Location</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1598864061%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-location-options/index.html">LocationOptions</a></div><div class="brief "><p class="paragraph">Location options that combine notification, sensor, cellular positioning, GNSS positioning, WiFi positioning and power options.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1638320685%2FClasslikes%2F1617540583" anchor-label="LocationPowerMode" id="-1638320685%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-power-mode/index.html"><span>Location</span><wbr></wbr><span>Power</span><wbr></wbr><span><span>Mode</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1638320685%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">enum </span><a href="-location-power-mode/index.html">LocationPowerMode</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-location-power-mode/index.html">LocationPowerMode</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Controls how aggressively the engine requests positioning measurements, balancing battery consumption and location update frequency. The positioning options specified in <a href="-location-options/index.html">com.here.sdk.location.LocationOptions</a> determine which positioning technologies may be used. Actual location accuracy and update frequency depend on measurement availability and environmental conditions, and are not guaranteed by the selected power mode.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1123184255%2FClasslikes%2F1617540583" anchor-label="LocationStatusListener" id="-1123184255%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-location-status-listener/index.html"><span>Location</span><wbr></wbr><span>Status</span><wbr></wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1123184255%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-location-status-listener/index.html">LocationStatusListener</a></div><div class="brief "><p class="paragraph">Interface for listening the LocationEngine status updates.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1277527693%2FClasslikes%2F1617540583" anchor-label="NotificationOptions" id="-1277527693%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-notification-options/index.html"><span>Notification</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1277527693%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-notification-options/index.html">NotificationOptions</a></div><div class="brief "><p class="paragraph">Positioning notification options.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="916699395%2FClasslikes%2F1617540583" anchor-label="PowerOptions" id="916699395%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-power-options/index.html"><span>Power</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="916699395%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-power-options/index.html">PowerOptions</a></div><div class="brief "><p class="paragraph">Options for controlling positioning power consumption.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1762992794%2FClasslikes%2F1617540583" anchor-label="SatellitePositioningOptions" id="-1762992794%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-satellite-positioning-options/index.html"><span>Satellite</span><wbr></wbr><span>Positioning</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1762992794%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-satellite-positioning-options/index.html">SatellitePositioningOptions</a></div><div class="brief "><p class="paragraph">GNSS positioning options.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-15434750%2FClasslikes%2F1617540583" anchor-label="SensorOptions" id="-15434750%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sensor-options/index.html"><span>Sensor</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-15434750%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-sensor-options/index.html">SensorOptions</a></div><div class="brief "><p class="paragraph">Options for controlling sensor usage in positioning.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1539494398%2FClasslikes%2F1617540583" anchor-label="WifiPositioningOptions" id="-1539494398%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-wifi-positioning-options/index.html"><span>Wifi</span><wbr></wbr><span>Positioning</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1539494398%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-wifi-positioning-options/index.html">WifiPositioningOptions</a></div><div class="brief "><p class="paragraph">Wi-Fi positioning options.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

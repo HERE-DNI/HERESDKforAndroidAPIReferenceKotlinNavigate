@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference</title>
+    <link href="../../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../../styles/style.css" rel="Stylesheet">
+<link href="../../../../styles/main.css" rel="Stylesheet">
+<link href="../../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../../ui-kit/ui-kit.min.js" defer></script>
+<script type="text/javascript" src="../../../../scripts/symbol-parameters-wrapper_deferred.js" defer></script>
+<link rel="stylesheet" href="../../../../styles/here-overrides.css">
+<meta name="copyright" content="© 2026 HERE Europe B.V."><meta name="html_title" content="HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference"><meta name="DC.Document.Id" content="b1ec8374-2ef4-49d2-a4af-83c40e23ad13"><meta name="DC.Document.Name" content="HERE SDK for Android - API Reference - Release(Kotlin) - API Reference"><meta name="DC.Product.Name" content="HERE SDK for Android - API Reference - Release(Kotlin)"><meta name="DC.Product.Version" content="4.29.0.0"><meta name="DC.Creation.Date" content="2026-12-18T14:40:04+00:00"></head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../../../index.html">
+                    API Reference
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    API Reference
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu">
+<nav class="here-package-index" aria-labelledby="here-package-index-title">
+  <h2 id="here-package-index-title" class="here-package-index__title">Packages</h2>
+  <ul class="here-package-index__list">
+      <li><a href="../../../../-a-p-i%20-reference/com.here/index.html">com.here</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.animation/index.html">com.here.sdk.animation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core/index.html">com.here.sdk.core</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.engine/index.html">com.here.sdk.core.engine</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.errors/index.html">com.here.sdk.core.errors</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.threading/index.html">com.here.sdk.core.threading</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.electronichorizon/index.html">com.here.sdk.electronichorizon</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.engine/index.html">com.here.sdk.engine</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.ev/index.html">com.here.sdk.ev</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.gestures/index.html">com.here.sdk.gestures</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.location/index.html">com.here.sdk.location</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapdata/index.html">com.here.sdk.mapdata</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapdata.ocm/index.html">com.here.sdk.mapdata.ocm</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.maploader/index.html">com.here.sdk.maploader</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.maploader.remote.connection/index.html">com.here.sdk.maploader.remote.connection</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapmatcher/index.html">com.here.sdk.mapmatcher</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview/index.html">com.here.sdk.mapview</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview.datasource/index.html">com.here.sdk.mapview.datasource</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview.mapobject/index.html">com.here.sdk.mapview.mapobject</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.navigation/index.html">com.here.sdk.navigation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.prefetcher/index.html">com.here.sdk.prefetcher</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.routing/index.html">com.here.sdk.routing</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.search/index.html">com.here.sdk.search</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.traffic/index.html">com.here.sdk.traffic</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.trafficawarenavigation/index.html">com.here.sdk.trafficawarenavigation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.trafficbroadcast/index.html">com.here.sdk.trafficbroadcast</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.transport/index.html">com.here.sdk.transport</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue/index.html">com.here.sdk.venue</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.control/index.html">com.here.sdk.venue.control</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.data/index.html">com.here.sdk.venue.data</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.routing/index.html">com.here.sdk.venue.routing</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.service/index.html">com.here.sdk.venue.service</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.style/index.html">com.here.sdk.venue.style</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.warner/index.html">com.here.sdk.warner</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.time/index.html">com.here.time</a></li>
+  </ul>
+</nav>
+</div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="API Reference::com.here.sdk.mapdata.ocm/RoadSurfaceAttributeNames.Companion///PointingToDeclaration//1617540583">
+  <div class="breadcrumbs"><a href="../../../../index.html">API Reference</a><span class="delimiter">/</span><a href="../../index.html">com.here.sdk.mapdata.ocm</a><span class="delimiter">/</span><a href="../index.html">RoadSurfaceAttributeNames</a><span class="delimiter">/</span><span class="current">Companion</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Companion</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">object </span><a href="index.html">Companion</a></div></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="PROPERTY">
+        <h2 class="">Properties</h2>
+        <div class="table"><a data-name="2089848692%2FProperties%2F1617540583" anchor-label="COMPLIANT_WITH_SPECIFICATION" id="2089848692%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-c-o-m-p-l-i-a-n-t_-w-i-t-h_-s-p-e-c-i-f-i-c-a-t-i-o-n.html"><span>COMPLIANT_</span><wbr></wbr><span>WITH_</span><wbr></wbr><span><span>SPECIFICATION</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2089848692%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-c-o-m-p-l-i-a-n-t_-w-i-t-h_-s-p-e-c-i-f-i-c-a-t-i-o-n.html">COMPLIANT_WITH_SPECIFICATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Defines a HERE HAD (Highly Autonomous Driving) content specification a feature is compliant with.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="52570060%2FProperties%2F1617540583" anchor-label="COUNTRY_CODE" id="52570060%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-c-o-u-n-t-r-y_-c-o-d-e.html"><span>COUNTRY_</span><wbr></wbr><span>CODE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="52570060%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-c-o-u-n-t-r-y_-c-o-d-e.html">COUNTRY_CODE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">ISO country code.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-796926408%2FProperties%2F1617540583" anchor-label="ELEVATED" id="-796926408%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-l-e-v-a-t-e-d.html"><span><span>ELEVATED</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-796926408%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-e-l-e-v-a-t-e-d.html">ELEVATED</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indicates if this road surface is elevated relatively to the ground.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1564190458%2FProperties%2F1617540583" anchor-label="FUNCTIONAL_CLASS" id="-1564190458%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-u-n-c-t-i-o-n-a-l_-c-l-a-s-s.html"><span>FUNCTIONAL_</span><wbr></wbr><span>CLASS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1564190458%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-u-n-c-t-i-o-n-a-l_-c-l-a-s-s.html">FUNCTIONAL_CLASS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The hierarchical classification of the road network.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1723218023%2FProperties%2F1617540583" anchor-label="GORE" id="1723218023%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-g-o-r-e.html"><span><span>GORE</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1723218023%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-g-o-r-e.html">GORE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indicates if this road surface is a gore area.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="551124616%2FProperties%2F1617540583" anchor-label="IS_BOAT_FERRY" id="551124616%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-b-o-a-t_-f-e-r-r-y.html"><span>IS_</span><wbr></wbr><span>BOAT_</span><wbr></wbr><span>FERRY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="551124616%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-b-o-a-t_-f-e-r-r-y.html">IS_BOAT_FERRY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The road represents a generalised route of a boat ferry for passengers or vehicles over water, including routes to pedestrian only islands, tourist areas, commuter ferry routes open to only pedestrians, etc. Boat Ferry can be used for map display and routing.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-535762182%2FProperties%2F1617540583" anchor-label="IS_BRIDGE" id="-535762182%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-b-r-i-d-g-e.html"><span>IS_</span><wbr></wbr><span>BRIDGE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-535762182%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-b-r-i-d-g-e.html">IS_BRIDGE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Identifies a structure that allows a road, railway, or walkway to pass over another road, railway, waterway, or valley serving map display and route guidance functionalities. Bridge is published on segments that represent significant bridges and/or overpasses; elevated roads are not published as bridge.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="711203988%2FProperties%2F1617540583" anchor-label="IS_CARPOOL_ROAD" id="711203988%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-c-a-r-p-o-o-l_-r-o-a-d.html"><span>IS_</span><wbr></wbr><span>CARPOOL_</span><wbr></wbr><span>ROAD</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="711203988%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-c-a-r-p-o-o-l_-r-o-a-d.html">IS_CARPOOL_ROAD</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Identifies a road where at some point all lanes serve as carpool lanes, where HOV vehicles only are allowed to travel. It can be used to avoid routing on carpool segments and to provide explicit instructions. Carpool Road is published when all lanes are used as carpool (HOV) and can be closed to all traffic at specific times or can be open to non-HOV vehicles at specific times.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2019403838%2FProperties%2F1617540583" anchor-label="IS_CONTROLLED_ACCESS" id="-2019403838%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-c-o-n-t-r-o-l-l-e-d_-a-c-c-e-s-s.html"><span>IS_</span><wbr></wbr><span>CONTROLLED_</span><wbr></wbr><span>ACCESS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2019403838%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-c-o-n-t-r-o-l-l-e-d_-a-c-c-e-s-s.html">IS_CONTROLLED_ACCESS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Controlled access roads are roads with limited entrances and exits that allow uninterrupted high-speed traffic flow. For example, the Interstate/Freeway network in the United States or the Motorway network in Europe. Controlled Access can be used for map display, avoidance of freeway/motorway, publishing speed limits, and route guidance timing.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-932503508%2FProperties%2F1617540583" anchor-label="IS_DELIVERY_ROAD" id="-932503508%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-d-e-l-i-v-e-r-y_-r-o-a-d.html"><span>IS_</span><wbr></wbr><span>DELIVERY_</span><wbr></wbr><span>ROAD</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-932503508%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-d-e-l-i-v-e-r-y_-r-o-a-d.html">IS_DELIVERY_ROAD</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indiciation of a delivery road.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1721764028%2FProperties%2F1617540583" anchor-label="IS_DIMINISHED_PRIORITY" id="-1721764028%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-d-i-m-i-n-i-s-h-e-d_-p-r-i-o-r-i-t-y.html"><span>IS_</span><wbr></wbr><span>DIMINISHED_</span><wbr></wbr><span>PRIORITY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1721764028%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-d-i-m-i-n-i-s-h-e-d_-p-r-i-o-r-i-t-y.html">IS_DIMINISHED_PRIORITY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Diminished Priority indicates a link allows access to motor vehicles, but at a reduced speed and volume while giving higher priority to pedestrians and/or bicycles.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="4876488%2FProperties%2F1617540583" anchor-label="IS_EXPRESS_LANE" id="4876488%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-e-x-p-r-e-s-s_-l-a-n-e.html"><span>IS_</span><wbr></wbr><span>EXPRESS_</span><wbr></wbr><span>LANE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="4876488%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-e-x-p-r-e-s-s_-l-a-n-e.html">IS_EXPRESS_LANE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An Express Lane is a lane or set of lanes usually physically separated from the major roadway with limited entry and exit points to quickly move traffic in and out of a major metropolitan city. An Express Lane can be reversible, bidirectional, or one-way and can be used to prioritise ongoing traffic to take the express lane.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2074557626%2FProperties%2F1617540583" anchor-label="IS_LIMITED_ACCESS" id="2074557626%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-l-i-m-i-t-e-d_-a-c-c-e-s-s.html"><span>IS_</span><wbr></wbr><span>LIMITED_</span><wbr></wbr><span>ACCESS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2074557626%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-l-i-m-i-t-e-d_-a-c-c-e-s-s.html">IS_LIMITED_ACCESS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indicates separately digitised, high speed roads where traffic is controlled via ramps. Limited Access Road can be used for map display, freeway/motorway avoidance, and route guidance timing. In EMEA, Limited Access Road are complementary to Controlled Access road. In the rest of the world, Limited Access Road is the same as Controlled Access road.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-429719799%2FProperties%2F1617540583" anchor-label="IS_MOVABLE_BRIDGE" id="-429719799%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-m-o-v-a-b-l-e_-b-r-i-d-g-e.html"><span>IS_</span><wbr></wbr><span>MOVABLE_</span><wbr></wbr><span>BRIDGE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-429719799%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-m-o-v-a-b-l-e_-b-r-i-d-g-e.html">IS_MOVABLE_BRIDGE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Movable Bridge indicates a bridge that moves to allow passage (usually) for boats or barges.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="643386337%2FProperties%2F1617540583" anchor-label="IS_MULTIPLY_DIGITIZED" id="643386337%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-m-u-l-t-i-p-l-y_-d-i-g-i-t-i-z-e-d.html"><span>IS_</span><wbr></wbr><span>MULTIPLY_</span><wbr></wbr><span>DIGITIZED</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="643386337%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-m-u-l-t-i-p-l-y_-d-i-g-i-t-i-z-e-d.html">IS_MULTIPLY_DIGITIZED</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Multiply Digitised identifies separately digitised roads, i.e., roads that are digitised with one line per direction of traffic instead of one line per road. May be used to improve map matching, to improve quality of guidance, and to identify opposing lanes of traffic when it is reasonable to represent them as a single line on displays. Multiply Digitised may be flagged on roads when certain physical features (e.g. a walkway, a tram, a bus lane) are located between the separately digitised opposing roadbeds if driver perception remains unchanged.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2120936691%2FProperties%2F1617540583" anchor-label="IS_PAVED" id="2120936691%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-p-a-v-e-d.html"><span>IS_</span><wbr></wbr><span>PAVED</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2120936691%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-p-a-v-e-d.html">IS_PAVED</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indicates whether the navigable segment is paved. Paved is primarily used for map display and routing by assigning higher penalties to unpaved roads. Paved roads are made of concrete, asphalt, cobblestone or brick. Unpaved roads do not have a solid surface, e.g. are made of gravel, dirt or grass.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2003266012%2FProperties%2F1617540583" anchor-label="IS_PRIORITY_ROAD" id="2003266012%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-p-r-i-o-r-i-t-y_-r-o-a-d.html"><span>IS_</span><wbr></wbr><span>PRIORITY_</span><wbr></wbr><span>ROAD</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2003266012%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-p-r-i-o-r-i-t-y_-r-o-a-d.html">IS_PRIORITY_ROAD</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indicates road stretches that have signs indicating priority on the road. On these roads all traffic has priority over the traffic on the incoming roads. Priority Road can be used for route planning to achieve lower fuel consumption</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="997591508%2FProperties%2F1617540583" anchor-label="IS_PRIVATE" id="997591508%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-p-r-i-v-a-t-e.html"><span>IS_</span><wbr></wbr><span>PRIVATE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="997591508%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-p-r-i-v-a-t-e.html">IS_PRIVATE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Private identifies roads that are not maintained by an organisation responsible for maintenance of public roads. Allows for unique cartographic representation of roads that restrict public use. May be used to avoid routing through a private road.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1474387869%2FProperties%2F1617540583" anchor-label="IS_PUBLIC_ACCESS" id="1474387869%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-p-u-b-l-i-c_-a-c-c-e-s-s.html"><span>IS_</span><wbr></wbr><span>PUBLIC_</span><wbr></wbr><span>ACCESS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1474387869%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-p-u-b-l-i-c_-a-c-c-e-s-s.html">IS_PUBLIC_ACCESS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indicates if the road is available to general public (motorcycle, pedestrian and bicycle) if not, routing would not propose route going through this segment but would allow it as starting point or ending point of route</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-471555594%2FProperties%2F1617540583" anchor-label="IS_RAIL_FERRY" id="-471555594%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-r-a-i-l_-f-e-r-r-y.html"><span>IS_</span><wbr></wbr><span>RAIL_</span><wbr></wbr><span>FERRY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-471555594%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-r-a-i-l_-f-e-r-r-y.html">IS_RAIL_FERRY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The segment represents a generalised route of a ferry for passengers or vehicles via rail. Rail Ferry is used for display purpose on the map. Rail Ferry is applied on a segment that represent a ferry route for vehicles over rail such as: a route for ferrying passengers over rail, if destination is not accessible by the road network or prohibits the use of automobiles.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2013025263%2FProperties%2F1617540583" anchor-label="IS_RAMP" id="-2013025263%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-r-a-m-p.html"><span>IS_</span><wbr></wbr><span>RAMP</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2013025263%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-r-a-m-p.html">IS_RAMP</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Range is a ramp: connects roads that do not intersect at grade. Ramp allows explication of maneuvers involving ramps (e.g., “Take the ramp”) and for route guidance when determining if sign text should be used.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1756937138%2FProperties%2F1617540583" anchor-label="IS_REVERSIBLE" id="-1756937138%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-r-e-v-e-r-s-i-b-l-e.html"><span>IS_</span><wbr></wbr><span>REVERSIBLE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1756937138%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-r-e-v-e-r-s-i-b-l-e.html">IS_REVERSIBLE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A reversible lane is a road which can be physically separated from the motorway that changes direction for a specific time frame. For example, all lanes are northbound in the morning then reversed to be southbound in the evening. Reversible is published if all lanes on the road are reversible, which means roads where all lanes are accessible in both directions at specific times of the day.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="407939235%2FProperties%2F1617540583" anchor-label="IS_TOLLWAY" id="407939235%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-t-o-l-l-w-a-y.html"><span>IS_</span><wbr></wbr><span>TOLLWAY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="407939235%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-t-o-l-l-w-a-y.html">IS_TOLLWAY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Identifies a road for which a fee must be paid to use the road. Tollway may be used for map display (e.g., different rendering of toll roads) and routing. Tollway is flagged on roads that require a fee for traversal.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="729671419%2FProperties%2F1617540583" anchor-label="IS_TUNNEL" id="729671419%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-i-s_-t-u-n-n-e-l.html"><span>IS_</span><wbr></wbr><span>TUNNEL</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="729671419%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-i-s_-t-u-n-n-e-l.html">IS_TUNNEL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Identifies an enclosed (on all sides) passageway through or under an obstruction. This attribute can be used for display or route guidance.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2046962581%2FProperties%2F1617540583" anchor-label="LANE_TYPE" id="-2046962581%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-l-a-n-e_-t-y-p-e.html"><span>LANE_</span><wbr></wbr><span>TYPE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2046962581%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-l-a-n-e_-t-y-p-e.html">LANE_TYPE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Identifies the type of lane.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1498840333%2FProperties%2F1617540583" anchor-label="LOCAL_ID" id="-1498840333%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-l-o-c-a-l_-i-d.html"><span>LOCAL_</span><wbr></wbr><span>ID</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1498840333%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-l-o-c-a-l_-i-d.html">LOCAL_ID</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The local_id of the road surface in the current tile.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1966607976%2FProperties%2F1617540583" anchor-label="TRAVEL_DIRECTION" id="1966607976%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-t-r-a-v-e-l_-d-i-r-e-c-t-i-o-n.html"><span>TRAVEL_</span><wbr></wbr><span>DIRECTION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1966607976%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-t-r-a-v-e-l_-d-i-r-e-c-t-i-o-n.html">TRAVEL_DIRECTION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Travel direction relative to geometry.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="745967751%2FProperties%2F1617540583" anchor-label="TRUCK_TOLL" id="745967751%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-t-r-u-c-k_-t-o-l-l.html"><span>TRUCK_</span><wbr></wbr><span>TOLL</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="745967751%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-t-r-u-c-k_-t-o-l-l.html">TRUCK_TOLL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Identifies a road for which a fee must be paid to use the road by trucks.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="256408682%2FProperties%2F1617540583" anchor-label="UNDER_CONSTRUCTION" id="256408682%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-u-n-d-e-r_-c-o-n-s-t-r-u-c-t-i-o-n.html"><span>UNDER_</span><wbr></wbr><span><span>CONSTRUCTION</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="256408682%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-u-n-d-e-r_-c-o-n-s-t-r-u-c-t-i-o-n.html">UNDER_CONSTRUCTION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Indicates if the road is under construction.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1467596249%2FProperties%2F1617540583" anchor-label="Z_LEVEL" id="1467596249%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-z_-l-e-v-e-l.html"><span>Z_</span><wbr></wbr><span>LEVEL</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1467596249%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-z_-l-e-v-e-l.html">Z_LEVEL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">The relative vertical stacking of a road surface geometry.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference</title>
+    <link href="../../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../../styles/style.css" rel="Stylesheet">
+<link href="../../../../styles/main.css" rel="Stylesheet">
+<link href="../../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../../ui-kit/ui-kit.min.js" defer></script>
+<script type="text/javascript" src="../../../../scripts/symbol-parameters-wrapper_deferred.js" defer></script>
+<link rel="stylesheet" href="../../../../styles/here-overrides.css">
+<meta name="copyright" content="© 2026 HERE Europe B.V."><meta name="html_title" content="HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference"><meta name="DC.Document.Id" content="b1ec8374-2ef4-49d2-a4af-83c40e23ad13"><meta name="DC.Document.Name" content="HERE SDK for Android - API Reference - Release(Kotlin) - API Reference"><meta name="DC.Product.Name" content="HERE SDK for Android - API Reference - Release(Kotlin)"><meta name="DC.Product.Version" content="4.29.0.0"><meta name="DC.Creation.Date" content="2026-12-18T14:40:04+00:00"></head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../../../index.html">
+                    API Reference
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    API Reference
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu">
+<nav class="here-package-index" aria-labelledby="here-package-index-title">
+  <h2 id="here-package-index-title" class="here-package-index__title">Packages</h2>
+  <ul class="here-package-index__list">
+      <li><a href="../../../../-a-p-i%20-reference/com.here/index.html">com.here</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.animation/index.html">com.here.sdk.animation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core/index.html">com.here.sdk.core</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.engine/index.html">com.here.sdk.core.engine</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.errors/index.html">com.here.sdk.core.errors</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.threading/index.html">com.here.sdk.core.threading</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.electronichorizon/index.html">com.here.sdk.electronichorizon</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.engine/index.html">com.here.sdk.engine</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.ev/index.html">com.here.sdk.ev</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.gestures/index.html">com.here.sdk.gestures</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.location/index.html">com.here.sdk.location</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapdata/index.html">com.here.sdk.mapdata</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapdata.ocm/index.html">com.here.sdk.mapdata.ocm</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.maploader/index.html">com.here.sdk.maploader</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.maploader.remote.connection/index.html">com.here.sdk.maploader.remote.connection</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapmatcher/index.html">com.here.sdk.mapmatcher</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview/index.html">com.here.sdk.mapview</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview.datasource/index.html">com.here.sdk.mapview.datasource</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview.mapobject/index.html">com.here.sdk.mapview.mapobject</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.navigation/index.html">com.here.sdk.navigation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.prefetcher/index.html">com.here.sdk.prefetcher</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.routing/index.html">com.here.sdk.routing</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.search/index.html">com.here.sdk.search</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.traffic/index.html">com.here.sdk.traffic</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.trafficawarenavigation/index.html">com.here.sdk.trafficawarenavigation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.trafficbroadcast/index.html">com.here.sdk.trafficbroadcast</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.transport/index.html">com.here.sdk.transport</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue/index.html">com.here.sdk.venue</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.control/index.html">com.here.sdk.venue.control</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.data/index.html">com.here.sdk.venue.data</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.routing/index.html">com.here.sdk.venue.routing</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.service/index.html">com.here.sdk.venue.service</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.style/index.html">com.here.sdk.venue.style</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.warner/index.html">com.here.sdk.warner</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.time/index.html">com.here.time</a></li>
+  </ul>
+</nav>
+</div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="API Reference::com.here.sdk.search/PlaceCategory.Companion///PointingToDeclaration//1617540583">
+  <div class="breadcrumbs"><a href="../../../../index.html">API Reference</a><span class="delimiter">/</span><a href="../../index.html">com.here.sdk.search</a><span class="delimiter">/</span><a href="../index.html">PlaceCategory</a><span class="delimiter">/</span><span class="current">Companion</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Companion</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">object </span><a href="index.html">Companion</a></div></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="PROPERTY">
+        <h2 class="">Properties</h2>
+        <div class="table"><a data-name="1414813241%2FProperties%2F1617540583" anchor-label="ACCOMMODATION" id="1414813241%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-c-c-o-m-m-o-d-a-t-i-o-n.html"><span><span>ACCOMMODATION</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1414813241%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-a-c-c-o-m-m-o-d-a-t-i-o-n.html">ACCOMMODATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places offering lodging accommodations, dwellings or similar living quarters to travellers, such as hotels, motels, resorts, cruise ships and campgrounds.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-132772822%2FProperties%2F1617540583" anchor-label="ACCOMMODATION_HOTEL_MOTEL" id="-132772822%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-c-c-o-m-m-o-d-a-t-i-o-n_-h-o-t-e-l_-m-o-t-e-l.html"><span>ACCOMMODATION_</span><wbr></wbr><span>HOTEL_</span><wbr></wbr><span>MOTEL</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-132772822%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-a-c-c-o-m-m-o-d-a-t-i-o-n_-h-o-t-e-l_-m-o-t-e-l.html">ACCOMMODATION_HOTEL_MOTEL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that provides lodging or temporary living quarters.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1551489372%2FProperties%2F1617540583" anchor-label="ACCOMMODATION_LODGING" id="1551489372%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-c-c-o-m-m-o-d-a-t-i-o-n_-l-o-d-g-i-n-g.html"><span>ACCOMMODATION_</span><wbr></wbr><span>LODGING</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1551489372%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-a-c-c-o-m-m-o-d-a-t-i-o-n_-l-o-d-g-i-n-g.html">ACCOMMODATION_LODGING</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that provides lodging to the public generally without room service.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="392662253%2FProperties%2F1617540583" anchor-label="AREAS_AND_BUILDINGS" id="392662253%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-r-e-a-s_-a-n-d_-b-u-i-l-d-i-n-g-s.html"><span>AREAS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>BUILDINGS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="392662253%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-a-r-e-a-s_-a-n-d_-b-u-i-l-d-i-n-g-s.html">AREAS_AND_BUILDINGS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places that are owned, operated or managed by municipalities, such as cities, towns, villages, boroughs and shires.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2006522815%2FProperties%2F1617540583" anchor-label="AREAS_AND_BUILDINGS_OUTDOOR_COMPLEX" id="2006522815%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-r-e-a-s_-a-n-d_-b-u-i-l-d-i-n-g-s_-o-u-t-d-o-o-r_-c-o-m-p-l-e-x.html"><span>AREAS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>BUILDINGS_</span><wbr></wbr><span>OUTDOOR_</span><wbr></wbr><span>COMPLEX</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2006522815%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-a-r-e-a-s_-a-n-d_-b-u-i-l-d-i-n-g-s_-o-u-t-d-o-o-r_-c-o-m-p-l-e-x.html">AREAS_AND_BUILDINGS_OUTDOOR_COMPLEX</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Outdoor areas or complexes with designations for specific businesses or interests.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-750056308%2FProperties%2F1617540583" anchor-label="AREAS_AND_BUILDINGS_RESIDENTAL_OFFICE" id="-750056308%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-a-r-e-a-s_-a-n-d_-b-u-i-l-d-i-n-g-s_-r-e-s-i-d-e-n-t-a-l_-o-f-f-i-c-e.html"><span>AREAS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>BUILDINGS_</span><wbr></wbr><span>RESIDENTAL_</span><wbr></wbr><span>OFFICE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-750056308%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-a-r-e-a-s_-a-n-d_-b-u-i-l-d-i-n-g-s_-r-e-s-i-d-e-n-t-a-l_-o-f-f-i-c-e.html">AREAS_AND_BUILDINGS_RESIDENTAL_OFFICE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Areas and buildings designated for residential or office use.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-957018013%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_COMMERCIAL_SERVICES" id="-957018013%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-c-o-m-m-e-r-c-i-a-l_-s-e-r-v-i-c-e-s.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>COMMERCIAL_</span><wbr></wbr><span>SERVICES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-957018013%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-c-o-m-m-e-r-c-i-a-l_-s-e-r-v-i-c-e-s.html">BUSINESS_AND_COMMERCIAL_SERVICES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that provide a service or product for use by other businesses.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="376904783%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_CONSUMER_SERVICES" id="376904783%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-c-o-n-s-u-m-e-r_-s-e-r-v-i-c-e-s.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>CONSUMER_</span><wbr></wbr><span>SERVICES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="376904783%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-c-o-n-s-u-m-e-r_-s-e-r-v-i-c-e-s.html">BUSINESS_AND_CONSUMER_SERVICES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An organization that provides consumer services for a variety of products for used by the public.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-785875002%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES" id="-785875002%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-785875002%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s.html">BUSINESS_AND_SERVICES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places that provide professional services to other businesses, such as printing, photocopying, graphic design, marketing, advertising and other general business services.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1668710933%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_ATM" id="-1668710933%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-a-t-m.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>ATM</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1668710933%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-a-t-m.html">BUSINESS_AND_SERVICES_ATM</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A computer terminal that allows bank customers to deposit, withdraw, or transfer funds without the assistance of a bank teller.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1708721697%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_BANKING" id="-1708721697%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-b-a-n-k-i-n-g.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>BANKING</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1708721697%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-b-a-n-k-i-n-g.html">BUSINESS_AND_SERVICES_BANKING</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that specialize in the maintenance, lending, exchange, or issuance of money.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1270528132%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_CAR_DEALER_SALES" id="1270528132%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-a-r_-d-e-a-l-e-r_-s-a-l-e-s.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>CAR_</span><wbr></wbr><span>DEALER_</span><wbr></wbr><span>SALES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1270528132%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-a-r_-d-e-a-l-e-r_-s-a-l-e-s.html">BUSINESS_AND_SERVICES_CAR_DEALER_SALES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that sell new automobiles and motorcycles.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="843663910%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_CAR_RENTAL" id="843663910%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-a-r_-r-e-n-t-a-l.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>CAR_</span><wbr></wbr><span>RENTAL</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="843663910%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-a-r_-r-e-n-t-a-l.html">BUSINESS_AND_SERVICES_CAR_RENTAL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that rent or lease automobiles.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1571145600%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_CAR_REPAIR_SERVICES" id="-1571145600%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-a-r_-r-e-p-a-i-r_-s-e-r-v-i-c-e-s.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>CAR_</span><wbr></wbr><span>REPAIR_</span><wbr></wbr><span>SERVICES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1571145600%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-a-r_-r-e-p-a-i-r_-s-e-r-v-i-c-e-s.html">BUSINESS_AND_SERVICES_CAR_REPAIR_SERVICES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that provide automotive repair services.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1900065398%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_COMMUNICATION_MEDIA" id="-1900065398%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-o-m-m-u-n-i-c-a-t-i-o-n_-m-e-d-i-a.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>COMMUNICATION_</span><wbr></wbr><span>MEDIA</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1900065398%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-c-o-m-m-u-n-i-c-a-t-i-o-n_-m-e-d-i-a.html">BUSINESS_AND_SERVICES_COMMUNICATION_MEDIA</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that provide communication services.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1608545937%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_EV_CHARGING_STATION" id="1608545937%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-e-v_-c-h-a-r-g-i-n-g_-s-t-a-t-i-o-n.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>EV_</span><wbr></wbr><span>CHARGING_</span><wbr></wbr><span>STATION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1608545937%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-e-v_-c-h-a-r-g-i-n-g_-s-t-a-t-i-o-n.html">BUSINESS_AND_SERVICES_EV_CHARGING_STATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that provide recharging services for electric vehicles.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1630702556%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_FUELING_STATION" id="-1630702556%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-f-u-e-l-i-n-g_-s-t-a-t-i-o-n.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>FUELING_</span><wbr></wbr><span>STATION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1630702556%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-f-u-e-l-i-n-g_-s-t-a-t-i-o-n.html">BUSINESS_AND_SERVICES_FUELING_STATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that sell fuel for vehicles, such as petrol, electricity etc.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="562171191%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_INDUSTRY" id="562171191%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-i-n-d-u-s-t-r-y.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>INDUSTRY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="562171191%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-i-n-d-u-s-t-r-y.html">BUSINESS_AND_SERVICES_INDUSTRY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that employ people in and around the city in which it is located.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1065713629%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_MONEY_CASH" id="-1065713629%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-m-o-n-e-y_-c-a-s-h.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>MONEY_</span><wbr></wbr><span>CASH</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1065713629%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-m-o-n-e-y_-c-a-s-h.html">BUSINESS_AND_SERVICES_MONEY_CASH</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that provide money related services.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1765946199%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_PETROL_GASOLINE_STATION" id="1765946199%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-p-e-t-r-o-l_-g-a-s-o-l-i-n-e_-s-t-a-t-i-o-n.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>PETROL_</span><wbr></wbr><span>GASOLINE_</span><wbr></wbr><span>STATION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1765946199%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-p-e-t-r-o-l_-g-a-s-o-l-i-n-e_-s-t-a-t-i-o-n.html">BUSINESS_AND_SERVICES_PETROL_GASOLINE_STATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that sell fuel, oil, and other motoring supplies.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-227084964%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_POLICE_FIRE_EMERGENCY" id="-227084964%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-p-o-l-i-c-e_-f-i-r-e_-e-m-e-r-g-e-n-c-y.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>POLICE_</span><wbr></wbr><span>FIRE_</span><wbr></wbr><span>EMERGENCY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-227084964%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-p-o-l-i-c-e_-f-i-r-e_-e-m-e-r-g-e-n-c-y.html">BUSINESS_AND_SERVICES_POLICE_FIRE_EMERGENCY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Municipal emergency services.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1905202250%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_POST_OFFICE" id="1905202250%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-p-o-s-t_-o-f-f-i-c-e.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>POST_</span><wbr></wbr><span>OFFICE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1905202250%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-p-o-s-t_-o-f-f-i-c-e.html">BUSINESS_AND_SERVICES_POST_OFFICE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An office or station that receives, sorts, dispatches and delivers mail to a specific area or region.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1489383590%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_TOURIST_INFORMATION" id="1489383590%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-t-o-u-r-i-s-t_-i-n-f-o-r-m-a-t-i-o-n.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>TOURIST_</span><wbr></wbr><span><span>INFORMATION</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1489383590%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-t-o-u-r-i-s-t_-i-n-f-o-r-m-a-t-i-o-n.html">BUSINESS_AND_SERVICES_TOURIST_INFORMATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Businesses that provide a variety of information for visiting tourists, such as event schedules, lodging/accommodations, restaurants, attractions and more.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="548494427%2FProperties%2F1617540583" anchor-label="BUSINESS_AND_SERVICES_TRUCK_SEMI_DEALER" id="548494427%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-t-r-u-c-k_-s-e-m-i_-d-e-a-l-e-r.html"><span>BUSINESS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>SERVICES_</span><wbr></wbr><span>TRUCK_</span><wbr></wbr><span>SEMI_</span><wbr></wbr><span>DEALER</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="548494427%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-b-u-s-i-n-e-s-s_-a-n-d_-s-e-r-v-i-c-e-s_-t-r-u-c-k_-s-e-m-i_-d-e-a-l-e-r.html">BUSINESS_AND_SERVICES_TRUCK_SEMI_DEALER</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Business that sell or service trucks and tractor trailers.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1131148962%2FProperties%2F1617540583" anchor-label="EAT_AND_DRINK" id="1131148962%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-a-t_-a-n-d_-d-r-i-n-k.html"><span>EAT_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>DRINK</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1131148962%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-e-a-t_-a-n-d_-d-r-i-n-k.html">EAT_AND_DRINK</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places where food or beverages are prepared or served.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-346189668%2FProperties%2F1617540583" anchor-label="EAT_AND_DRINK_COFFEE_TEA" id="-346189668%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-a-t_-a-n-d_-d-r-i-n-k_-c-o-f-f-e-e_-t-e-a.html"><span>EAT_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>DRINK_</span><wbr></wbr><span>COFFEE_</span><wbr></wbr><span>TEA</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-346189668%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-e-a-t_-a-n-d_-d-r-i-n-k_-c-o-f-f-e-e_-t-e-a.html">EAT_AND_DRINK_COFFEE_TEA</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment that sells drinks, such as coffee and tea, as well as refreshments.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1257988700%2FProperties%2F1617540583" anchor-label="EAT_AND_DRINK_RESTAURANT" id="1257988700%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-a-t_-a-n-d_-d-r-i-n-k_-r-e-s-t-a-u-r-a-n-t.html"><span>EAT_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>DRINK_</span><wbr></wbr><span>RESTAURANT</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1257988700%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-e-a-t_-a-n-d_-d-r-i-n-k_-r-e-s-t-a-u-r-a-n-t.html">EAT_AND_DRINK_RESTAURANT</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment that prepares and serves refreshments and prepared meals.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="992047278%2FProperties%2F1617540583" anchor-label="FACILITIES" id="992047278%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s.html"><span><span>FACILITIES</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="992047278%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s.html">FACILITIES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places associated with specialized facilities, such as sports venues, government buildings, health care centers and other types of facilities.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-977112699%2FProperties%2F1617540583" anchor-label="FACILITIES_EDUCATION" id="-977112699%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-e-d-u-c-a-t-i-o-n.html"><span>FACILITIES_</span><wbr></wbr><span>EDUCATION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-977112699%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-e-d-u-c-a-t-i-o-n.html">FACILITIES_EDUCATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Facilities that are used for educational purposes including training, coaching, universities and more.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="927728667%2FProperties%2F1617540583" anchor-label="FACILITIES_EVENT_SPACES" id="927728667%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-e-v-e-n-t_-s-p-a-c-e-s.html"><span>FACILITIES_</span><wbr></wbr><span>EVENT_</span><wbr></wbr><span>SPACES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="927728667%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-e-v-e-n-t_-s-p-a-c-e-s.html">FACILITIES_EVENT_SPACES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An area or facility used for the hosting of fairs and conventions.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1726147914%2FProperties%2F1617540583" anchor-label="FACILITIES_GOVERNMENT_COMMUNITTY" id="1726147914%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-g-o-v-e-r-n-m-e-n-t_-c-o-m-m-u-n-i-t-t-y.html"><span>FACILITIES_</span><wbr></wbr><span>GOVERNMENT_</span><wbr></wbr><span>COMMUNITTY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1726147914%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-g-o-v-e-r-n-m-e-n-t_-c-o-m-m-u-n-i-t-t-y.html">FACILITIES_GOVERNMENT_COMMUNITTY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A Place where government services are provided.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-391353925%2FProperties%2F1617540583" anchor-label="FACILITIES_HOSPITAL_HEALTHCARE" id="-391353925%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-h-o-s-p-i-t-a-l_-h-e-a-l-t-h-c-a-r-e.html"><span>FACILITIES_</span><wbr></wbr><span>HOSPITAL_</span><wbr></wbr><span>HEALTHCARE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-391353925%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-h-o-s-p-i-t-a-l_-h-e-a-l-t-h-c-a-r-e.html">FACILITIES_HOSPITAL_HEALTHCARE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Facilities that include dental offices, hospitals, nursing homes and other health care-related services.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1535617070%2FProperties%2F1617540583" anchor-label="FACILITIES_LIBRARY" id="-1535617070%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-l-i-b-r-a-r-y.html"><span>FACILITIES_</span><wbr></wbr><span>LIBRARY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1535617070%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-l-i-b-r-a-r-y.html">FACILITIES_LIBRARY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Facilities that offer books, periodicals, audio, video and other material for public use.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-277303523%2FProperties%2F1617540583" anchor-label="FACILITIES_OTHER" id="-277303523%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-o-t-h-e-r.html"><span>FACILITIES_</span><wbr></wbr><span>OTHER</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-277303523%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-o-t-h-e-r.html">FACILITIES_OTHER</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Facilities with miscellaneous uses such as Clubhouses, Offices, and Registration Offices.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2020954251%2FProperties%2F1617540583" anchor-label="FACILITIES_PARKING" id="-2020954251%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-p-a-r-k-i-n-g.html"><span>FACILITIES_</span><wbr></wbr><span>PARKING</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2020954251%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-p-a-r-k-i-n-g.html">FACILITIES_PARKING</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Area or building used for parking cars.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="423593081%2FProperties%2F1617540583" anchor-label="FACILITIES_SCHOOL" id="423593081%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-s-c-h-o-o-l.html"><span>FACILITIES_</span><wbr></wbr><span>SCHOOL</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="423593081%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-s-c-h-o-o-l.html">FACILITIES_SCHOOL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Educational facilities that include primary schools, secondary schools and more.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1903513822%2FProperties%2F1617540583" anchor-label="FACILITIES_VENUE_SPORTS" id="1903513822%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-f-a-c-i-l-i-t-i-e-s_-v-e-n-u-e_-s-p-o-r-t-s.html"><span>FACILITIES_</span><wbr></wbr><span>VENUE_</span><wbr></wbr><span>SPORTS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1903513822%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-f-a-c-i-l-i-t-i-e-s_-v-e-n-u-e_-s-p-o-r-t-s.html">FACILITIES_VENUE_SPORTS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A facility used for individual and team sports including recreational sports.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1477136440%2FProperties%2F1617540583" anchor-label="GOING_OUT_CINEMA" id="-1477136440%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-g-o-i-n-g_-o-u-t_-c-i-n-e-m-a.html"><span>GOING_</span><wbr></wbr><span>OUT_</span><wbr></wbr><span>CINEMA</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1477136440%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-g-o-i-n-g_-o-u-t_-c-i-n-e-m-a.html">GOING_OUT_CINEMA</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment that shows movies through screen projection.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="59387897%2FProperties%2F1617540583" anchor-label="GOING_OUT_ENTERTAINMENT" id="59387897%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-g-o-i-n-g_-o-u-t_-e-n-t-e-r-t-a-i-n-m-e-n-t.html"><span>GOING_</span><wbr></wbr><span>OUT_</span><wbr></wbr><span><span>ENTERTAINMENT</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="59387897%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-g-o-i-n-g_-o-u-t_-e-n-t-e-r-t-a-i-n-m-e-n-t.html">GOING_OUT_ENTERTAINMENT</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places commonly associated with entertainment, such as bars, cinemas, theatres, casinos and night clubs.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-632255094%2FProperties%2F1617540583" anchor-label="GOING_OUT_GAMBLING_LOTTERY_BETTING" id="-632255094%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-g-o-i-n-g_-o-u-t_-g-a-m-b-l-i-n-g_-l-o-t-t-e-r-y_-b-e-t-t-i-n-g.html"><span>GOING_</span><wbr></wbr><span>OUT_</span><wbr></wbr><span>GAMBLING_</span><wbr></wbr><span>LOTTERY_</span><wbr></wbr><span>BETTING</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-632255094%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-g-o-i-n-g_-o-u-t_-g-a-m-b-l-i-n-g_-l-o-t-t-e-r-y_-b-e-t-t-i-n-g.html">GOING_OUT_GAMBLING_LOTTERY_BETTING</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment that provides gambling entertainment.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1482340333%2FProperties%2F1617540583" anchor-label="GOING_OUT_NIGHTLIFE" id="1482340333%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-g-o-i-n-g_-o-u-t_-n-i-g-h-t-l-i-f-e.html"><span>GOING_</span><wbr></wbr><span>OUT_</span><wbr></wbr><span>NIGHTLIFE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1482340333%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-g-o-i-n-g_-o-u-t_-n-i-g-h-t-l-i-f-e.html">GOING_OUT_NIGHTLIFE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment that provides evening entertainment and usually serves alcoholic beverages.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1792307371%2FProperties%2F1617540583" anchor-label="GOING_OUT_THEATRE_MUSIC_CULTURE" id="-1792307371%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-g-o-i-n-g_-o-u-t_-t-h-e-a-t-r-e_-m-u-s-i-c_-c-u-l-t-u-r-e.html"><span>GOING_</span><wbr></wbr><span>OUT_</span><wbr></wbr><span>THEATRE_</span><wbr></wbr><span>MUSIC_</span><wbr></wbr><span>CULTURE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1792307371%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-g-o-i-n-g_-o-u-t_-t-h-e-a-t-r-e_-m-u-s-i-c_-c-u-l-t-u-r-e.html">GOING_OUT_THEATRE_MUSIC_CULTURE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment where various types of performing arts are presented.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="927638225%2FProperties%2F1617540583" anchor-label="LEISURE_AND_OUTDOOR" id="927638225%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-l-e-i-s-u-r-e_-a-n-d_-o-u-t-d-o-o-r.html"><span>LEISURE_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>OUTDOOR</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="927638225%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-l-e-i-s-u-r-e_-a-n-d_-o-u-t-d-o-o-r.html">LEISURE_AND_OUTDOOR</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places that are designated for sports, recreation, parking, beaches and other leisure and outdoor activities.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="583628469%2FProperties%2F1617540583" anchor-label="LEISURE_OTHER" id="583628469%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-l-e-i-s-u-r-e_-o-t-h-e-r.html"><span>LEISURE_</span><wbr></wbr><span>OTHER</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="583628469%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-l-e-i-s-u-r-e_-o-t-h-e-r.html">LEISURE_OTHER</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A park that contains rides and/or other entertainment which may be based on a central theme.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-707930080%2FProperties%2F1617540583" anchor-label="LEISURE_OUTDOOR_RECREATION" id="-707930080%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-l-e-i-s-u-r-e_-o-u-t-d-o-o-r_-r-e-c-r-e-a-t-i-o-n.html"><span>LEISURE_</span><wbr></wbr><span>OUTDOOR_</span><wbr></wbr><span>RECREATION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-707930080%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-l-e-i-s-u-r-e_-o-u-t-d-o-o-r_-r-e-c-r-e-a-t-i-o-n.html">LEISURE_OUTDOOR_RECREATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Public land preserved and maintained for recreational use.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1308883119%2FProperties%2F1617540583" anchor-label="NATURAL_AND_GEOGRAPHICAL" id="1308883119%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l.html"><span>NATURAL_</span><wbr></wbr><span>AND_</span><wbr></wbr><span><span>GEOGRAPHICAL</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1308883119%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l.html">NATURAL_AND_GEOGRAPHICAL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for natural or man-made areas of regional importance, such as bodies of water, mountains, forested areas and other geographic areas.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="769125698%2FProperties%2F1617540583" anchor-label="NATURAL_AND_GEOGRAPHICAL_BODY_OF_WATER" id="769125698%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-b-o-d-y_-o-f_-w-a-t-e-r.html"><span>NATURAL_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>GEOGRAPHICAL_</span><wbr></wbr><span>BODY_</span><wbr></wbr><span>OF_</span><wbr></wbr><span>WATER</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="769125698%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-b-o-d-y_-o-f_-w-a-t-e-r.html">NATURAL_AND_GEOGRAPHICAL_BODY_OF_WATER</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A natural and geographical feature of the earth's surface that is covered with water, such as a lake, river, stream or ocean.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1518029806%2FProperties%2F1617540583" anchor-label="NATURAL_AND_GEOGRAPHICAL_FOREST_HEALTH_OTHER_VEGETATION" id="1518029806%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-f-o-r-e-s-t_-h-e-a-l-t-h_-o-t-h-e-r_-v-e-g-e-t-a-t-i-o-n.html"><span>NATURAL_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>GEOGRAPHICAL_</span><wbr></wbr><span>FOREST_</span><wbr></wbr><span>HEALTH_</span><wbr></wbr><span>OTHER_</span><wbr></wbr><span>VEGETATION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1518029806%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-f-o-r-e-s-t_-h-e-a-l-t-h_-o-t-h-e-r_-v-e-g-e-t-a-t-i-o-n.html">NATURAL_AND_GEOGRAPHICAL_FOREST_HEALTH_OTHER_VEGETATION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A dense growth of trees, open uncultivated land or other large masses of vegetation.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1184290433%2FProperties%2F1617540583" anchor-label="NATURAL_AND_GEOGRAPHICAL_MOUNTAIN_OR_HILL" id="1184290433%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-m-o-u-n-t-a-i-n_-o-r_-h-i-l-l.html"><span>NATURAL_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>GEOGRAPHICAL_</span><wbr></wbr><span>MOUNTAIN_</span><wbr></wbr><span>OR_</span><wbr></wbr><span>HILL</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1184290433%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-m-o-u-n-t-a-i-n_-o-r_-h-i-l-l.html">NATURAL_AND_GEOGRAPHICAL_MOUNTAIN_OR_HILL</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A natural and geographical feature that is higher than the surrounding land.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1429959262%2FProperties%2F1617540583" anchor-label="NATURAL_AND_GEOGRAPHICAL_OTHER" id="1429959262%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-o-t-h-e-r.html"><span>NATURAL_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>GEOGRAPHICAL_</span><wbr></wbr><span>OTHER</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1429959262%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-o-t-h-e-r.html">NATURAL_AND_GEOGRAPHICAL_OTHER</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A feature not classified as a Body of Water, Mountain or Hill, Undersea Feature, or Forest, Heath or Other Vegetation.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1969508926%2FProperties%2F1617540583" anchor-label="NATURAL_AND_GEOGRAPHICAL_UNDERSEA_FEATURE" id="1969508926%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-u-n-d-e-r-s-e-a_-f-e-a-t-u-r-e.html"><span>NATURAL_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>GEOGRAPHICAL_</span><wbr></wbr><span>UNDERSEA_</span><wbr></wbr><span>FEATURE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1969508926%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-n-a-t-u-r-a-l_-a-n-d_-g-e-o-g-r-a-p-h-i-c-a-l_-u-n-d-e-r-s-e-a_-f-e-a-t-u-r-e.html">NATURAL_AND_GEOGRAPHICAL_UNDERSEA_FEATURE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A natural or artificial feature that is below sea level.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-982856665%2FProperties%2F1617540583" anchor-label="SHOPPING" id="-982856665%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g.html"><span><span>SHOPPING</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-982856665%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g.html">SHOPPING</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places where consumer goods are commonly sold, such as clothing stores, grocery stores, hardware stores and other types of shopping centers.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-405628978%2FProperties%2F1617540583" anchor-label="SHOPPING_BOOKSTORE" id="-405628978%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-b-o-o-k-s-t-o-r-e.html"><span>SHOPPING_</span><wbr></wbr><span>BOOKSTORE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-405628978%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-b-o-o-k-s-t-o-r-e.html">SHOPPING_BOOKSTORE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells books, magazines and other reading material.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1769965214%2FProperties%2F1617540583" anchor-label="SHOPPING_CLOTHING_AND_ACCESORIES" id="-1769965214%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-c-l-o-t-h-i-n-g_-a-n-d_-a-c-c-e-s-o-r-i-e-s.html"><span>SHOPPING_</span><wbr></wbr><span>CLOTHING_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>ACCESORIES</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1769965214%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-c-l-o-t-h-i-n-g_-a-n-d_-a-c-c-e-s-o-r-i-e-s.html">SHOPPING_CLOTHING_AND_ACCESORIES</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells apparel items, garments or fashion accessories for men, women, and children.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-989895737%2FProperties%2F1617540583" anchor-label="SHOPPING_CONSUMER_GOODS" id="-989895737%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-c-o-n-s-u-m-e-r_-g-o-o-d-s.html"><span>SHOPPING_</span><wbr></wbr><span>CONSUMER_</span><wbr></wbr><span>GOODS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-989895737%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-c-o-n-s-u-m-e-r_-g-o-o-d-s.html">SHOPPING_CONSUMER_GOODS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells a variety of products targeted to consumers.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2009174285%2FProperties%2F1617540583" anchor-label="SHOPPING_CONVENIENCE_STORE" id="2009174285%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-c-o-n-v-e-n-i-e-n-c-e_-s-t-o-r-e.html"><span>SHOPPING_</span><wbr></wbr><span>CONVENIENCE_</span><wbr></wbr><span>STORE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2009174285%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-c-o-n-v-e-n-i-e-n-c-e_-s-t-o-r-e.html">SHOPPING_CONVENIENCE_STORE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment that sells groceries, candy, toiletries, soft drinks, tobacco products, newspapers and other products.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="373765120%2FProperties%2F1617540583" anchor-label="SHOPPING_DEPARTMENT_STORE" id="373765120%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-d-e-p-a-r-t-m-e-n-t_-s-t-o-r-e.html"><span>SHOPPING_</span><wbr></wbr><span>DEPARTMENT_</span><wbr></wbr><span>STORE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="373765120%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-d-e-p-a-r-t-m-e-n-t_-s-t-o-r-e.html">SHOPPING_DEPARTMENT_STORE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells a wide variety of merchandise that is organized by product or service departments.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="182165603%2FProperties%2F1617540583" anchor-label="SHOPPING_DRUGSTORE_PHARMACY" id="182165603%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-d-r-u-g-s-t-o-r-e_-p-h-a-r-m-a-c-y.html"><span>SHOPPING_</span><wbr></wbr><span>DRUGSTORE_</span><wbr></wbr><span>PHARMACY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="182165603%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-d-r-u-g-s-t-o-r-e_-p-h-a-r-m-a-c-y.html">SHOPPING_DRUGSTORE_PHARMACY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells medications, toiletry items and other retail cosmetics.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1093552271%2FProperties%2F1617540583" anchor-label="SHOPPING_ELECTRONICS" id="1093552271%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-e-l-e-c-t-r-o-n-i-c-s.html"><span>SHOPPING_</span><wbr></wbr><span><span>ELECTRONICS</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1093552271%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-e-l-e-c-t-r-o-n-i-c-s.html">SHOPPING_ELECTRONICS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells consumer electronics and electronic entertainment equipment.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2008693147%2FProperties%2F1617540583" anchor-label="SHOPPING_FOOD_AND_DRINK" id="-2008693147%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-f-o-o-d_-a-n-d_-d-r-i-n-k.html"><span>SHOPPING_</span><wbr></wbr><span>FOOD_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>DRINK</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2008693147%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-f-o-o-d_-a-n-d_-d-r-i-n-k.html">SHOPPING_FOOD_AND_DRINK</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells specialty products of a particular type of food or beverage.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1168333861%2FProperties%2F1617540583" anchor-label="SHOPPING_HAIR_AND_BEAUTY" id="1168333861%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-h-a-i-r_-a-n-d_-b-e-a-u-t-y.html"><span>SHOPPING_</span><wbr></wbr><span>HAIR_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>BEAUTY</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1168333861%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-h-a-i-r_-a-n-d_-b-e-a-u-t-y.html">SHOPPING_HAIR_AND_BEAUTY</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that provides hair styling and personal appearance services. Places in this category may also sell hair products and other related cosmetic items.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1011525669%2FProperties%2F1617540583" anchor-label="SHOPPING_HARDWARE_HOUSE_GARDEN" id="-1011525669%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-h-a-r-d-w-a-r-e_-h-o-u-s-e_-g-a-r-d-e-n.html"><span>SHOPPING_</span><wbr></wbr><span>HARDWARE_</span><wbr></wbr><span>HOUSE_</span><wbr></wbr><span>GARDEN</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1011525669%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-h-a-r-d-w-a-r-e_-h-o-u-s-e_-g-a-r-d-e-n.html">SHOPPING_HARDWARE_HOUSE_GARDEN</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A business that sells crafts, gardening, remodeling, or decorating items for the home.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2021998385%2FProperties%2F1617540583" anchor-label="SHOPPING_MALL_COMPLEX" id="-2021998385%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-h-o-p-p-i-n-g_-m-a-l-l_-c-o-m-p-l-e-x.html"><span>SHOPPING_</span><wbr></wbr><span>MALL_</span><wbr></wbr><span>COMPLEX</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2021998385%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-h-o-p-p-i-n-g_-m-a-l-l_-c-o-m-p-l-e-x.html">SHOPPING_MALL_COMPLEX</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A complex of businesses that are co-located and share common services.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-809401761%2FProperties%2F1617540583" anchor-label="SIGHTS_AND_MUSEUMS" id="-809401761%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-i-g-h-t-s_-a-n-d_-m-u-s-e-u-m-s.html"><span>SIGHTS_</span><wbr></wbr><span>AND_</span><wbr></wbr><span>MUSEUMS</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-809401761%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-i-g-h-t-s_-a-n-d_-m-u-s-e-u-m-s.html">SIGHTS_AND_MUSEUMS</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places of special interest, such as common tourist attractions, museums and places of worship.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1774628906%2FProperties%2F1617540583" anchor-label="SIGHTS_LANDMARK_ATTRACTION" id="1774628906%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-i-g-h-t-s_-l-a-n-d-m-a-r-k_-a-t-t-r-a-c-t-i-o-n.html"><span>SIGHTS_</span><wbr></wbr><span>LANDMARK_</span><wbr></wbr><span>ATTRACTION</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1774628906%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-i-g-h-t-s_-l-a-n-d-m-a-r-k_-a-t-t-r-a-c-t-i-o-n.html">SIGHTS_LANDMARK_ATTRACTION</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A designated area of special interest to tourists.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-130533744%2FProperties%2F1617540583" anchor-label="SIGHTS_MUSEUM" id="-130533744%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-i-g-h-t-s_-m-u-s-e-u-m.html"><span>SIGHTS_</span><wbr></wbr><span>MUSEUM</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-130533744%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-i-g-h-t-s_-m-u-s-e-u-m.html">SIGHTS_MUSEUM</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment dedicated to the preservation and exhibition of artistic, historical, or scientific artifacts.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1299195819%2FProperties%2F1617540583" anchor-label="SIGHTS_RELIGIOUS_PLACE" id="-1299195819%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-s-i-g-h-t-s_-r-e-l-i-g-i-o-u-s_-p-l-a-c-e.html"><span>SIGHTS_</span><wbr></wbr><span>RELIGIOUS_</span><wbr></wbr><span>PLACE</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1299195819%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-s-i-g-h-t-s_-r-e-l-i-g-i-o-u-s_-p-l-a-c-e.html">SIGHTS_RELIGIOUS_PLACE</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment special religious significance or where religious services are held.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="563273282%2FProperties%2F1617540583" anchor-label="TRANSPORT" id="563273282%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-t-r-a-n-s-p-o-r-t.html"><span><span>TRANSPORT</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="563273282%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-t-r-a-n-s-p-o-r-t.html">TRANSPORT</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">Top level category for places commonly associated with pedestrian and cargo transport facilities, including airports, rail yards and seaports.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1694821206%2FProperties%2F1617540583" anchor-label="TRANSPORT_AIRPORT" id="1694821206%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-t-r-a-n-s-p-o-r-t_-a-i-r-p-o-r-t.html"><span>TRANSPORT_</span><wbr></wbr><span>AIRPORT</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1694821206%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-t-r-a-n-s-p-o-r-t_-a-i-r-p-o-r-t.html">TRANSPORT_AIRPORT</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A designated area that serves various aspects of aviation related sports, including gliders, recreational aircraft and model airplanes.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-709292411%2FProperties%2F1617540583" anchor-label="TRANSPORT_CARGO" id="-709292411%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-t-r-a-n-s-p-o-r-t_-c-a-r-g-o.html"><span>TRANSPORT_</span><wbr></wbr><span>CARGO</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-709292411%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-t-r-a-n-s-p-o-r-t_-c-a-r-g-o.html">TRANSPORT_CARGO</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A facility that handles some aspect of the transportation of cargo freight.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-897294576%2FProperties%2F1617540583" anchor-label="TRANSPORT_PUBLIC" id="-897294576%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-t-r-a-n-s-p-o-r-t_-p-u-b-l-i-c.html"><span>TRANSPORT_</span><wbr></wbr><span>PUBLIC</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-897294576%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-t-r-a-n-s-p-o-r-t_-p-u-b-l-i-c.html">TRANSPORT_PUBLIC</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">A facility for travelers who are travelling between stops on public transport.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1740374647%2FProperties%2F1617540583" anchor-label="TRANSPORT_REST_AREA" id="-1740374647%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-t-r-a-n-s-p-o-r-t_-r-e-s-t_-a-r-e-a.html"><span>TRANSPORT_</span><wbr></wbr><span>REST_</span><wbr></wbr><span>AREA</span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1740374647%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-jvm-field/index.html"><span class="token annotation builtin">JvmField</span></a></div></div><span class="token keyword">val </span><a href="-t-r-a-n-s-p-o-r-t_-r-e-s-t_-a-r-e-a.html">TRANSPORT_REST_AREA</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></div><div class="brief "><p class="paragraph">An establishment along a motorway (controlled access road) that provides restrooms and parking.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

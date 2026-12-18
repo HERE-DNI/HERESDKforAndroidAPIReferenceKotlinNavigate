@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script>
+<script type="text/javascript" src="../../../scripts/symbol-parameters-wrapper_deferred.js" defer></script>
+<link rel="stylesheet" href="../../../styles/here-overrides.css">
+<meta name="copyright" content="© 2026 HERE Europe B.V."><meta name="html_title" content="HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference"><meta name="DC.Document.Id" content="b1ec8374-2ef4-49d2-a4af-83c40e23ad13"><meta name="DC.Document.Name" content="HERE SDK for Android - API Reference - Release(Kotlin) - API Reference"><meta name="DC.Product.Name" content="HERE SDK for Android - API Reference - Release(Kotlin)"><meta name="DC.Product.Version" content="4.29.0.0"><meta name="DC.Creation.Date" content="2026-12-18T14:40:04+00:00"></head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../../index.html">
+                    API Reference
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    API Reference
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu">
+<nav class="here-package-index" aria-labelledby="here-package-index-title">
+  <h2 id="here-package-index-title" class="here-package-index__title">Packages</h2>
+  <ul class="here-package-index__list">
+      <li><a href="../../../-a-p-i%20-reference/com.here/index.html">com.here</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.animation/index.html">com.here.sdk.animation</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core/index.html">com.here.sdk.core</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core.engine/index.html">com.here.sdk.core.engine</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core.errors/index.html">com.here.sdk.core.errors</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core.threading/index.html">com.here.sdk.core.threading</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.electronichorizon/index.html">com.here.sdk.electronichorizon</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.engine/index.html">com.here.sdk.engine</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.ev/index.html">com.here.sdk.ev</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.gestures/index.html">com.here.sdk.gestures</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.location/index.html">com.here.sdk.location</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapdata/index.html">com.here.sdk.mapdata</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapdata.ocm/index.html">com.here.sdk.mapdata.ocm</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.maploader/index.html">com.here.sdk.maploader</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.maploader.remote.connection/index.html">com.here.sdk.maploader.remote.connection</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapmatcher/index.html">com.here.sdk.mapmatcher</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapview/index.html">com.here.sdk.mapview</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapview.datasource/index.html">com.here.sdk.mapview.datasource</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapview.mapobject/index.html">com.here.sdk.mapview.mapobject</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.navigation/index.html">com.here.sdk.navigation</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.prefetcher/index.html">com.here.sdk.prefetcher</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.routing/index.html">com.here.sdk.routing</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.search/index.html">com.here.sdk.search</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.traffic/index.html">com.here.sdk.traffic</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.trafficawarenavigation/index.html">com.here.sdk.trafficawarenavigation</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.trafficbroadcast/index.html">com.here.sdk.trafficbroadcast</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.transport/index.html">com.here.sdk.transport</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue/index.html">com.here.sdk.venue</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.control/index.html">com.here.sdk.venue.control</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.data/index.html">com.here.sdk.venue.data</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.routing/index.html">com.here.sdk.venue.routing</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.service/index.html">com.here.sdk.venue.service</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.style/index.html">com.here.sdk.venue.style</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.warner/index.html">com.here.sdk.warner</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.time/index.html">com.here.time</a></li>
+  </ul>
+</nav>
+</div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="API Reference::com.here.sdk.mapview/MapView///PointingToDeclaration//1617540583">
+  <div class="breadcrumbs"><a href="../../../index.html">API Reference</a><span class="delimiter">/</span><a href="../index.html">com.here.sdk.mapview</a><span class="delimiter">/</span><span class="current">MapView</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Map</span><wbr></wbr><span><span>View</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">class </span><a href="index.html">MapView</a> : <a href="https://developer.android.com/reference/kotlin/android/widget/FrameLayout.html">FrameLayout</a>, <a href="../-map-view-base/index.html">MapViewBase</a></div><p class="paragraph">A view that can display a map. </p><p class="paragraph">The content of the map is controlled by <a href="../-map-scene/index.html">MapScene</a>, which is accessible by calling <a href="get-map-scene.html">getMapScene</a>. To display a map, map scene needs to be loaded with <span data-unresolved-link="com.here.sdk.mapview/MapScene/loadScene/#com.here.sdk.mapview.MapScheme#com.here.sdk.mapview.MapScene.LoadSceneCallback/PointingToDeclaration/">loadScene</span>. </p><p class="paragraph">Manipulating the way the map is displayed is possible using <a href="../-map-camera/index.html">MapCamera</a>, which is accessible by calling <a href="get-camera.html">getCamera</a>. </p><p class="paragraph">Gesture handling can be modified through the <a href="../../com.here.sdk.gestures/-gestures/index.html">Gestures</a> object, which is accessible by calling <a href="get-gestures.html">getGestures</a>. </p><h2 class="">Permissions</h2> To use the MapView the following application permissions need to be present: android.permission.INTERNET and android.permission.ACCESS_NETWORK_STATE <h2 class="">Rendering mode</h2><code class="lang-kotlin">MapView</code> can draw the map using either <code class="lang-kotlin">SurfaceView</code> or <code class="lang-kotlin">TextureView</code>. <p class="paragraph"><code class="lang-kotlin">SurfaceView</code> is the default method, offers best performance and works best for single screen applications where there's a single <code class="lang-kotlin">MapView</code> which is not part of a complex view hierarchy and takes no part in any UI animations. This method is known to cause graphical glitches in some scenarios (like embedding multiple <code class="lang-kotlin">MapView</code>s inside a view pager), especially on Android 12 and newer. </p><p class="paragraph"><code class="lang-kotlin">TextureView</code> is less performant, but behaves like any other view and can be easily transformed and animated, making it a better fit for applications with complex UI and/or multiple <code class="lang-kotlin">MapView</code>s as part of a complex view hierarchy. </p><p class="paragraph">Rendering mode can only be set when creating a <code class="lang-kotlin">MapView</code>, by setting <a href="../-map-view-options/render-mode.html">renderMode</a> and passing the options to the constructor. </p><h2 class="">Coordinate systems</h2> When dealing with view coordinates, physical pixels are used. MapView provides ways to translate between view and geographic coordinates using <a href="view-to-geo-coordinates.html">viewToGeoCoordinates</a> and <a href="geo-to-view-coordinates.html">geoToViewCoordinates</a> methods. Note that those two methods only work when the MapView is fully ready, so if there is a need to call them during lifecycle changes, they should be called from within <a href="-on-ready-listener/on-map-view-ready.html">onMapViewReady</a>. See Lifecycle section below for more details. <h2 class="">Map caching</h2><p class="paragraph">Two caching mechanisms are supported. First is in-memory cache, which keeps some number of map tiles around in memory to avoid repeated network requests or storage reads. The second mechanism is persistent cache that stores downloaded map data on the device. Persistent cache requires storage permission to be granted. </p><h2 class="">Lifecycle</h2><p class="paragraph">For <code class="lang-kotlin">MapView</code> to work correctly, it is required to call its lifecycle methods from the owner Activity: <a href="on-create.html">onCreate</a>, <a href="on-resume.html">onResume</a>, <a href="on-pause.html">onPause</a>, <a href="on-destroy.html">onDestroy</a>, <a href="on-save-instance-state.html">onSaveInstanceState</a>, <a href="on-stop.html">onStop</a> and <a href="on-restart.html">onRestart</a>. </p><p class="paragraph">When dealing with multiple <code class="lang-kotlin">MapView</code>s in a single Activity, an extra identifier needs to be passed to <a href="on-create.html">onCreate</a> and <a href="on-save-instance-state.html">onSaveInstanceState</a>. This identifier needs to be unique to all the <code class="lang-kotlin">MapView</code>s owned by the <code class="lang-kotlin">Activity</code> and needs to be the same when recreating the <code class="lang-kotlin">Activity</code>. </p><p class="paragraph">A <code class="lang-kotlin">MapView</code> is considered valid only after <a href="on-create.html">onCreate</a> or <a href="on-create.html">onCreate</a> and before <a href="on-destroy.html">onDestroy</a> is called. <code class="lang-kotlin">MapView</code> is also invalidated when the <a href="../../com.here.sdk.core.engine/-s-d-k-native-engine/index.html">com.here.sdk.core.engine.SDKNativeEngine</a> it is using is destroyed. <a href="is-valid.html">isValid</a> can be used to check the state of <code class="lang-kotlin">MapView</code>. </p><p class="paragraph"><code class="lang-kotlin">MapView</code> offers additional lifecycle event exposed through <a href="-on-ready-listener/index.html">OnReadyListener</a>. This can be used to determine when <code class="lang-kotlin">MapView</code> is fully ready for action, which means that map scene is loaded and drawing surface is ready to render a map. This is important for coordinate conversion methods and <a href="get-viewport-size.html">getViewportSize</a>, which work only when those conditions are met. When <code class="lang-kotlin">OnReadyListener</code> is set in <code class="lang-kotlin">Activity</code>'s <code class="lang-kotlin">onCreate()</code> before any other operation is performed on the <code class="lang-kotlin">MapView</code>, then <a href="-on-ready-listener/on-map-view-ready.html">onMapViewReady</a> is called: </p><ul><li>after map scene is successfully loaded for the first time</li><li>some time after <code class="lang-kotlin">Activity</code>'s <code class="lang-kotlin">onResume()</code>, assuming map scene had been loaded before</li></ul><p class="paragraph">Note: Before using any API in this class, <code class="lang-kotlin">SDKNativeEngine</code> must be already initialized.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="">Constructors</h2>
+        <div class="table"><a data-name="1211561056%2FConstructors%2F1617540583" anchor-label="MapView" id="1211561056%2FConstructors%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-togglable="CONSTRUCTOR" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-map-view.html"><span>Map</span><wbr></wbr><span><span>View</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1211561056%2FConstructors%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter ">options<span class="token operator">: </span><a href="../-map-view-options/index.html">MapViewOptions</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Simple constructor to use when creating a map view from code.</div><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Simple constructor to use when creating a map view from code.</div><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter ">attrs<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/util/AttributeSet.html">AttributeSet</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Creates a new instance.</div><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter ">attrs<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/util/AttributeSet.html">AttributeSet</a><span class="token punctuation">, </span></span><span class="parameter ">defStyleAttr<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Creates a new instance.</div><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">engine<span class="token operator">: </span><a href="../../com.here.sdk.core.engine/-s-d-k-native-engine/index.html">SDKNativeEngine</a><span class="token punctuation">, </span></span><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter ">attrs<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/util/AttributeSet.html">AttributeSet</a><span class="token punctuation">, </span></span><span class="parameter ">defStyleAttr<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Creates a new instance.</div><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">engine<span class="token operator">: </span><a href="../../com.here.sdk.core.engine/-s-d-k-native-engine/index.html">SDKNativeEngine</a><span class="token punctuation">, </span></span><span class="parameter ">options<span class="token operator">: </span><a href="../-map-view-options/index.html">MapViewOptions</a><span class="token punctuation">, </span></span><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter ">attrs<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/util/AttributeSet.html">AttributeSet</a><span class="token punctuation">, </span></span><span class="parameter ">defStyleAttr<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Creates a new instance.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="TYPE">
+        <h2 class="">Types</h2>
+        <div class="table"><a data-name="-1374088103%2FClasslikes%2F1617540583" anchor-label="OnReadyListener" id="-1374088103%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-on-ready-listener/index.html"><span>On</span><wbr></wbr><span>Ready</span><wbr></wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1374088103%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/java/lang/FunctionalInterface.html"><span class="token annotation builtin">FunctionalInterface</span></a></div></div><span class="token keyword">interface </span><a href="-on-ready-listener/index.html">OnReadyListener</a></div><div class="brief ">Listener that gets notified when MapView is fully initialized and ready to handle all operations, which means that map scene is loaded and drawing surface is ready to render a map.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2014661953%2FClasslikes%2F1617540583" anchor-label="TakeScreenshotCallback" id="-2014661953%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-take-screenshot-callback/index.html"><span>Take</span><wbr></wbr><span>Screenshot</span><wbr></wbr><span><span>Callback</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2014661953%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/java/lang/FunctionalInterface.html"><span class="token annotation builtin">FunctionalInterface</span></a></div></div><span class="token keyword">interface </span><a href="-take-screenshot-callback/index.html">TakeScreenshotCallback</a></div><div class="brief ">Callback to be called on retrieval of screenshot.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1926400641%2FClasslikes%2F1617540583" anchor-label="ViewPin" id="1926400641%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-view-pin/index.html"><span>View</span><wbr></wbr><span><span>Pin</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1926400641%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-view-pin/index.html">ViewPin</a></div><div class="brief ">A ViewPin is used to display Android views at a fixed location on the map.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="">Functions</h2>
+        <div class="table"><a data-name="1555040436%2FFunctions%2F1617540583" anchor-label="addLifecycleListener" id="1555040436%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="add-lifecycle-listener.html"><span>add</span><wbr></wbr><span>Lifecycle</span><wbr></wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1555040436%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="add-lifecycle-listener.html"><span class="token function">addLifecycleListener</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>lifecycleListener<span class="token operator">: </span><a href="../-map-view-lifecycle-listener/index.html">MapViewLifecycleListener</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Adds a <a href="../-map-view-lifecycle-listener/index.html">com.here.sdk.mapview.MapViewLifecycleListener</a> to this map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1231283554%2FFunctions%2F1617540583" anchor-label="geoToViewCoordinates" id="-1231283554%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="geo-to-view-coordinates.html"><span>geo</span><wbr></wbr><span>To</span><wbr></wbr><span>View</span><wbr></wbr><span><span>Coordinates</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1231283554%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="geo-to-view-coordinates.html"><span class="token function">geoToViewCoordinates</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>geoCoordinates<span class="token operator">: </span><a href="../../com.here.sdk.core/-geo-coordinates/index.html">GeoCoordinates</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.here.sdk.core/-point2-d/index.html">Point2D</a></div><div class="brief ">Converts geographical coordinates to view coordinates (in pixels).</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1233873757%2FFunctions%2F1617540583" anchor-label="getCamera" id="-1233873757%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-camera.html"><span>get</span><wbr></wbr><span><span>Camera</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1233873757%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-camera.html"><span class="token function">getCamera</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-map-camera/index.html">MapCamera</a></div><div class="brief ">Gets the camera control object for the map.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1154654171%2FFunctions%2F1617540583" anchor-label="getFrameRate" id="-1154654171%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-frame-rate.html"><span>get</span><wbr></wbr><span>Frame</span><wbr></wbr><span><span>Rate</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1154654171%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-frame-rate.html"><span class="token function">getFrameRate</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief ">Gets maximum render frame rate in frames per second.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1910783906%2FFunctions%2F1617540583" anchor-label="getGestures" id="-1910783906%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-gestures.html"><span>get</span><wbr></wbr><span><span>Gestures</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1910783906%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-gestures.html"><span class="token function">getGestures</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.here.sdk.gestures/-gestures/index.html">Gestures</a></div><div class="brief ">Returns the gestures control object</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1582639386%2FFunctions%2F1617540583" anchor-label="getHereMap" id="-1582639386%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-here-map.html"><span>get</span><wbr></wbr><span>Here</span><wbr></wbr><span><span>Map</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1582639386%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-here-map.html"><span class="token function">getHereMap</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-here-map/index.html">HereMap</a></div><div class="brief ">Gets the HereMap associated with this map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-336904875%2FFunctions%2F1617540583" anchor-label="getMapContext" id="-336904875%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-map-context.html"><span>get</span><wbr></wbr><span>Map</span><wbr></wbr><span><span>Context</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-336904875%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-map-context.html"><span class="token function">getMapContext</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-map-context/index.html">MapContext</a></div><div class="brief ">Gets the map context associated with this map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-752334120%2FFunctions%2F1617540583" anchor-label="getMapScene" id="-752334120%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-map-scene.html"><span>get</span><wbr></wbr><span>Map</span><wbr></wbr><span><span>Scene</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-752334120%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-map-scene.html"><span class="token function">getMapScene</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-map-scene/index.html">MapScene</a></div><div class="brief ">Gets the map scene associated with this map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1888392388%2FFunctions%2F1617540583" anchor-label="getPixelScale" id="1888392388%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-pixel-scale.html"><span>get</span><wbr></wbr><span>Pixel</span><wbr></wbr><span><span>Scale</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1888392388%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-pixel-scale.html"><span class="token function">getPixelScale</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief ">Gets the pixel scale factor used by this MapView.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-781601416%2FFunctions%2F1617540583" anchor-label="getPrimaryLanguage" id="-781601416%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-primary-language.html"><span>get</span><wbr></wbr><span>Primary</span><wbr></wbr><span><span>Language</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-781601416%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-primary-language.html"><span class="token function">getPrimaryLanguage</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.here.sdk.core/-language-code/index.html">LanguageCode</a></div><div class="brief ">Gets code of currently set primary map display language.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2032262918%2FFunctions%2F1617540583" anchor-label="getSecondaryLanguage" id="2032262918%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-secondary-language.html"><span>get</span><wbr></wbr><span>Secondary</span><wbr></wbr><span><span>Language</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2032262918%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-secondary-language.html"><span class="token function">getSecondaryLanguage</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.here.sdk.core/-language-code/index.html">LanguageCode</a></div><div class="brief ">Gets code of currently set secondary map display language.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="623910419%2FFunctions%2F1617540583" anchor-label="getShadowQuality" id="623910419%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-shadow-quality.html"><span>get</span><wbr></wbr><span>Shadow</span><wbr></wbr><span><span>Quality</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="623910419%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-shadow-quality.html"><span class="token function">getShadowQuality</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-shadow-quality/index.html">ShadowQuality</a></div><div class="brief ">Gets the currently set shadow quality.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2143297797%2FFunctions%2F1617540583" anchor-label="getViewPins" id="2143297797%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-view-pins.html"><span>get</span><wbr></wbr><span>View</span><wbr></wbr><span><span>Pins</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2143297797%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-view-pins.html"><span class="token function">getViewPins</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/java/util/List.html">List</a><span class="token operator">&lt;</span><a href="-view-pin/index.html">MapView.ViewPin</a><span class="token operator">&gt;</span></div><div class="brief ">Returns a copy of the list of views currently pinned to the map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1482953727%2FFunctions%2F1617540583" anchor-label="getViewportSize" id="-1482953727%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-viewport-size.html"><span>get</span><wbr></wbr><span>Viewport</span><wbr></wbr><span><span>Size</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1482953727%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-viewport-size.html"><span class="token function">getViewportSize</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.here.sdk.core/-size2-d/index.html">Size2D</a></div><div class="brief ">Gets the size of this map view in physical pixels.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1787206157%2FFunctions%2F1617540583" anchor-label="getWatermarkSize" id="1787206157%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-watermark-size.html"><span>get</span><wbr></wbr><span>Watermark</span><wbr></wbr><span><span>Size</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1787206157%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="get-watermark-size.html"><span class="token function">getWatermarkSize</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.here.sdk.core/-size2-d/index.html">Size2D</a></div><div class="brief ">Returns the watermark size in physical pixels.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1163394580%2FFunctions%2F1617540583" anchor-label="isValid" id="-1163394580%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-valid.html"><span>is</span><wbr></wbr><span><span>Valid</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1163394580%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="is-valid.html"><span class="token function">isValid</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief ">Returns whether this <code class="lang-kotlin">MapView</code> is valid.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1665374918%2FFunctions%2F1617540583" anchor-label="onCreate" id="-1665374918%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-create.html"><span>on</span><wbr></wbr><span><span>Create</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1665374918%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-create.html"><span class="token function">onCreate</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">bundle<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/os/Bundle.html">Bundle</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onCreate() method of the lifecycle owner before calling any other MapView methods.</div><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-create.html"><span class="token function">onCreate</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">bundle<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/os/Bundle.html">Bundle</a><span class="token punctuation">, </span></span><span class="parameter ">identifier<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/java/lang/String.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onCreate() method of the lifecycle owner before calling any other MapView methods if there are multiple MapViews instances to (re)create.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="843332003%2FFunctions%2F1617540583" anchor-label="onDestroy" id="843332003%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-destroy.html"><span>on</span><wbr></wbr><span><span>Destroy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="843332003%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-destroy.html"><span class="token function">onDestroy</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onDestroy() method of the lifecycle owner</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="898551591%2FFunctions%2F1617540583" anchor-label="onPause" id="898551591%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-pause.html"><span>on</span><wbr></wbr><span><span>Pause</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="898551591%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-pause.html"><span class="token function">onPause</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onPause() method of the lifecycle owner.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1236978990%2FFunctions%2F1617540583" anchor-label="onRestart" id="1236978990%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-restart.html"><span>on</span><wbr></wbr><span><span>Restart</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1236978990%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-restart.html"><span class="token function">onRestart</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onRestart() method of the lifecycle owner.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1171438480%2FFunctions%2F1617540583" anchor-label="onResume" id="1171438480%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-resume.html"><span>on</span><wbr></wbr><span><span>Resume</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1171438480%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-resume.html"><span class="token function">onResume</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onResume() method of the lifecycle owner.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1207199410%2FFunctions%2F1617540583" anchor-label="onSaveInstanceState" id="-1207199410%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-save-instance-state.html"><span>on</span><wbr></wbr><span>Save</span><wbr></wbr><span>Instance</span><wbr></wbr><span><span>State</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1207199410%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-save-instance-state.html"><span class="token function">onSaveInstanceState</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">bundle<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/os/Bundle.html">Bundle</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onSaveInstance() method of the lifecycle owner.</div><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-save-instance-state.html"><span class="token function">onSaveInstanceState</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">bundle<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/os/Bundle.html">Bundle</a><span class="token punctuation">, </span></span><span class="parameter ">identifier<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/java/lang/String.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onSaveInstance() method of the lifecycle owner if multiple MapView instances are present.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1898634587%2FFunctions%2F1617540583" anchor-label="onStop" id="1898634587%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-stop.html"><span>on</span><wbr></wbr><span><span>Stop</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1898634587%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-stop.html"><span class="token function">onStop</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief ">Call this method in the onStop() method of the lifecycle owner.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="22876001%2FFunctions%2F1617540583" anchor-label="pick" id="22876001%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="pick.html"><span><span>pick</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="22876001%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="pick.html"><span class="token function">pick</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a> </span>filter<span class="token operator">: </span><a href="../-map-scene/-map-pick-filter/index.html">MapScene.MapPickFilter</a><span class="token punctuation">, </span></span><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>viewArea<span class="token operator">: </span><a href="../../com.here.sdk.core/-rectangle2-d/index.html">Rectangle2D</a><span class="token punctuation">, </span></span><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>callback<span class="token operator">: </span><a href="../-map-view-base/-map-pick-callback/index.html">MapViewBase.MapPickCallback</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Returns all map content located inside the specified pick area.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1022143004%2FFunctions%2F1617540583" anchor-label="pinView" id="1022143004%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="pin-view.html"><span>pin</span><wbr></wbr><span><span>View</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1022143004%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="pin-view.html"><span class="token function">pinView</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>view<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/view/View.html">View</a><span class="token punctuation">, </span></span><span class="parameter ">coordinates<span class="token operator">: </span><a href="../../com.here.sdk.core/-geo-coordinates/index.html">GeoCoordinates</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-view-pin/index.html">MapView.ViewPin</a></div><div class="brief ">Pins a <a href="https://developer.android.com/reference/kotlin/android/view/View.html">View</a> to the <code class="lang-kotlin">MapView</code> and returns a proxy object that can be used to control the pinning.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1981134193%2FFunctions%2F1617540583" anchor-label="removeLifecycleListener" id="-1981134193%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="remove-lifecycle-listener.html"><span>remove</span><wbr></wbr><span>Lifecycle</span><wbr></wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1981134193%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="remove-lifecycle-listener.html"><span class="token function">removeLifecycleListener</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>lifecycleListener<span class="token operator">: </span><a href="../-map-view-lifecycle-listener/index.html">MapViewLifecycleListener</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Removes a <a href="../-map-view-lifecycle-listener/index.html">com.here.sdk.mapview.MapViewLifecycleListener</a> from this map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="991774576%2FFunctions%2F1617540583" anchor-label="setFixedSize" id="991774576%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-fixed-size.html"><span>set</span><wbr></wbr><span>Fixed</span><wbr></wbr><span><span>Size</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="991774576%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-fixed-size.html"><span class="token function">setFixedSize</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">width<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">height<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">factor<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Requests a fixed size to be used for rendering this MapView.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1972839134%2FFunctions%2F1617540583" anchor-label="setFrameRate" id="-1972839134%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-frame-rate.html"><span>set</span><wbr></wbr><span>Frame</span><wbr></wbr><span><span>Rate</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1972839134%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-frame-rate.html"><span class="token function">setFrameRate</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Sets maximum render frame rate in frames per second.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1177817677%2FFunctions%2F1617540583" anchor-label="setOnReadyListener" id="1177817677%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-on-ready-listener.html"><span>set</span><wbr></wbr><span>On</span><wbr></wbr><span>Ready</span><wbr></wbr><span><span>Listener</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1177817677%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-on-ready-listener.html"><span class="token function">setOnReadyListener</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">readyListener<span class="token operator">: </span><a href="-on-ready-listener/index.html">MapView.OnReadyListener</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Sets the OnReadyListener, which will be notified once MapView initialization has been finished.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-5902699%2FFunctions%2F1617540583" anchor-label="setPrimaryLanguage" id="-5902699%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-primary-language.html"><span>set</span><wbr></wbr><span>Primary</span><wbr></wbr><span><span>Language</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-5902699%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-primary-language.html"><span class="token function">setPrimaryLanguage</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a> </span>languageCode<span class="token operator">: </span><a href="../../com.here.sdk.core/-language-code/index.html">LanguageCode</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Set desired primary map display language for all instances of MapView.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1311414435%2FFunctions%2F1617540583" anchor-label="setSecondaryLanguage" id="1311414435%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-secondary-language.html"><span>set</span><wbr></wbr><span>Secondary</span><wbr></wbr><span><span>Language</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1311414435%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-secondary-language.html"><span class="token function">setSecondaryLanguage</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a> </span>languageCode<span class="token operator">: </span><a href="../../com.here.sdk.core/-language-code/index.html">LanguageCode</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Set desired secondary map display language for all instances of MapView.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="259832498%2FFunctions%2F1617540583" anchor-label="setShadowQuality" id="259832498%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-shadow-quality.html"><span>set</span><wbr></wbr><span>Shadow</span><wbr></wbr><span><span>Quality</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="259832498%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-shadow-quality.html"><span class="token function">setShadowQuality</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">shadowQuality<span class="token operator">: </span><a href="../-shadow-quality/index.html">ShadowQuality</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Set desired shadow quality for all instances of MapView/MapSurface.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="594342249%2FFunctions%2F1617540583" anchor-label="setVisibility" id="594342249%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-visibility.html"><span>set</span><wbr></wbr><span><span>Visibility</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="594342249%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-visibility.html"><span class="token function">setVisibility</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">visibility<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Sets the visibility of MapView.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="880578879%2FFunctions%2F1617540583" anchor-label="setWatermarkLocation" id="880578879%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-watermark-location.html"><span>set</span><wbr></wbr><span>Watermark</span><wbr></wbr><span><span>Location</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="880578879%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="set-watermark-location.html"><span class="token function">setWatermarkLocation</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>anchor<span class="token operator">: </span><a href="../../com.here.sdk.core/-anchor2-d/index.html">Anchor2D</a><span class="token punctuation">, </span></span><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>offset<span class="token operator">: </span><a href="../../com.here.sdk.core/-point2-d/index.html">Point2D</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Sets the position of the HERE logo watermark within the map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1529294786%2FFunctions%2F1617540583" anchor-label="takeScreenshot" id="1529294786%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="take-screenshot.html"><span>take</span><wbr></wbr><span><span>Screenshot</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1529294786%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="take-screenshot.html"><span class="token function">takeScreenshot</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">callback<span class="token operator">: </span><a href="-take-screenshot-callback/index.html">MapView.TakeScreenshotCallback</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Asynchronously retrieves a screenshot of current map view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2143811402%2FFunctions%2F1617540583" anchor-label="unpinView" id="-2143811402%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="unpin-view.html"><span>unpin</span><wbr></wbr><span><span>View</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2143811402%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="unpin-view.html"><span class="token function">unpinView</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>view<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/view/View.html">View</a></span></span><span class="token punctuation">)</span></div><div class="brief ">Removes a <a href="-view-pin/index.html">ViewPin</a> from the <code class="lang-kotlin">MapView</code> by specifying the corresponding view.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-25160360%2FFunctions%2F1617540583" anchor-label="viewToGeoCoordinates" id="-25160360%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="view-to-geo-coordinates.html"><span>view</span><wbr></wbr><span>To</span><wbr></wbr><span>Geo</span><wbr></wbr><span><span>Coordinates</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-25160360%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/Nullable.html"><span class="token annotation builtin">Nullable</span></a></div></div><span class="token keyword">open </span><span class="token keyword">fun </span><a href="view-to-geo-coordinates.html"><span class="token function">viewToGeoCoordinates</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter "><span><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/NonNull.html"><span class="token annotation builtin">NonNull</span></a> </span>viewCoordinates<span class="token operator">: </span><a href="../../com.here.sdk.core/-point2-d/index.html">Point2D</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.here.sdk.core/-geo-coordinates/index.html">GeoCoordinates</a></div><div class="brief ">Converts view coordinates to geographical coordinates.</div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

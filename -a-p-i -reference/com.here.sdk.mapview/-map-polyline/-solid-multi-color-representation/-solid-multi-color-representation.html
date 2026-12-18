@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>SolidMultiColorRepresentation</title>
+    <link href="../../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../../styles/style.css" rel="Stylesheet">
+<link href="../../../../styles/main.css" rel="Stylesheet">
+<link href="../../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../../ui-kit/ui-kit.min.js" defer></script>
+<script type="text/javascript" src="../../../../scripts/symbol-parameters-wrapper_deferred.js" defer></script>
+<link rel="stylesheet" href="../../../../styles/here-overrides.css">
+<meta name="copyright" content="© 2026 HERE Europe B.V."><meta name="html_title" content="HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference"><meta name="DC.Document.Id" content="b1ec8374-2ef4-49d2-a4af-83c40e23ad13"><meta name="DC.Document.Name" content="HERE SDK for Android - API Reference - Release(Kotlin) - API Reference"><meta name="DC.Product.Name" content="HERE SDK for Android - API Reference - Release(Kotlin)"><meta name="DC.Product.Version" content="4.29.0.0"><meta name="DC.Creation.Date" content="2026-12-18T14:40:04+00:00"></head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../../../index.html">
+                    API Reference
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    API Reference
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu">
+<nav class="here-package-index" aria-labelledby="here-package-index-title">
+  <h2 id="here-package-index-title" class="here-package-index__title">Packages</h2>
+  <ul class="here-package-index__list">
+      <li><a href="../../../../-a-p-i%20-reference/com.here/index.html">com.here</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.animation/index.html">com.here.sdk.animation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core/index.html">com.here.sdk.core</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.engine/index.html">com.here.sdk.core.engine</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.errors/index.html">com.here.sdk.core.errors</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.core.threading/index.html">com.here.sdk.core.threading</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.electronichorizon/index.html">com.here.sdk.electronichorizon</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.engine/index.html">com.here.sdk.engine</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.ev/index.html">com.here.sdk.ev</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.gestures/index.html">com.here.sdk.gestures</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.location/index.html">com.here.sdk.location</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapdata/index.html">com.here.sdk.mapdata</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapdata.ocm/index.html">com.here.sdk.mapdata.ocm</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.maploader/index.html">com.here.sdk.maploader</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.maploader.remote.connection/index.html">com.here.sdk.maploader.remote.connection</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapmatcher/index.html">com.here.sdk.mapmatcher</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview/index.html">com.here.sdk.mapview</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview.datasource/index.html">com.here.sdk.mapview.datasource</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.mapview.mapobject/index.html">com.here.sdk.mapview.mapobject</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.navigation/index.html">com.here.sdk.navigation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.prefetcher/index.html">com.here.sdk.prefetcher</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.routing/index.html">com.here.sdk.routing</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.search/index.html">com.here.sdk.search</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.traffic/index.html">com.here.sdk.traffic</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.trafficawarenavigation/index.html">com.here.sdk.trafficawarenavigation</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.trafficbroadcast/index.html">com.here.sdk.trafficbroadcast</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.transport/index.html">com.here.sdk.transport</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue/index.html">com.here.sdk.venue</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.control/index.html">com.here.sdk.venue.control</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.data/index.html">com.here.sdk.venue.data</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.routing/index.html">com.here.sdk.venue.routing</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.service/index.html">com.here.sdk.venue.service</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.venue.style/index.html">com.here.sdk.venue.style</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.sdk.warner/index.html">com.here.sdk.warner</a></li>
+      <li><a href="../../../../-a-p-i%20-reference/com.here.time/index.html">com.here.time</a></li>
+  </ul>
+</nav>
+</div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="member" id="content" pageids="API Reference::com.here.sdk.mapview/MapPolyline.SolidMultiColorRepresentation/SolidMultiColorRepresentation/#com.here.sdk.mapview.MapMeasureDependentRenderSize#com.here.sdk.mapview.LineCap#kotlin.collections.List[kotlin.Double]#kotlin.collections.List[kotlin.Long]#kotlin.collections.List[com.here.sdk.core.Color]#kotlin.Double/PointingToDeclaration//1617540583">
+  <div class="breadcrumbs"><a href="../../../../index.html">API Reference</a><span class="delimiter">/</span><a href="../../index.html">com.here.sdk.mapview</a><span class="delimiter">/</span><a href="../index.html">MapPolyline</a><span class="delimiter">/</span><a href="index.html">SolidMultiColorRepresentation</a><span class="delimiter">/</span><span class="current">SolidMultiColorRepresentation</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Solid</span><wbr></wbr><span>Multi</span><wbr></wbr><span>Color</span><wbr></wbr><span><span>Representation</span></span></h1>
+  </div>
+  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">lineWidth<span class="token operator">: </span><a href="../../-map-measure-dependent-render-size/index.html">MapMeasureDependentRenderSize</a><span class="token punctuation">, </span></span><span class="parameter ">capShape<span class="token operator">: </span><a href="../../-line-cap/index.html">LineCap</a><span class="token punctuation">, </span></span><span class="parameter ">colorStops<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter ">colorIndices<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter ">colors<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../com.here.sdk.core/-color/index.html">Color</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter ">gradientLength<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span></div><p class="paragraph">Creates a representation for a multicolored line without an outline.</p><p class="paragraph">Color segment is defined by color stops. Color stop is specified as a polyline length ratio (0.0 - start of the polyline, 1.0 - end of the polyline). Color stop represents a color change starting at that exact point up until the next color stop. First color stop value in the list must be 0.0 and last color stop value in the list must be 1.0.</p><p class="paragraph">Progress color <code class="lang-kotlin">MapPolyline.progressColor</code> overrides any of the multiple color.</p><p class="paragraph">At map measures smaller than smallest map measure in the <code class="lang-kotlin">lineWidth</code> line width is constant and equal to the width given for the smallest map measure in the <code class="lang-kotlin">lineWidth</code>.</p><p class="paragraph">At map measures bigger than biggest map measure in the <code class="lang-kotlin">lineWidth</code> line width is constant and equal to the width given for the biggest map measure in the <code class="lang-kotlin">lineWidth</code>.</p><p class="paragraph">At map measures between two nearest given map measures line width is linearly interpolated between width values given for these map measures.</p><p class="paragraph">For <a href="../../-map-measure/-kind/index.html">com.here.sdk.mapview.MapMeasure.Kind</a> only <a href="../../-map-measure/-kind/-z-o-o-m_-l-e-v-e-l/index.html">com.here.sdk.mapview.MapMeasure.Kind.ZOOM_LEVEL</a> is supported.</p><p class="paragraph">For <a href="../../-render-size/-unit/index.html">com.here.sdk.mapview.RenderSize.Unit</a> only <a href="../../-render-size/-unit/-p-i-x-e-l-s/index.html">com.here.sdk.mapview.RenderSize.Unit.PIXELS</a> is supported.</p><p class="paragraph"><code class="lang-kotlin">lineWidth</code> must not be 0 (<code class="lang-kotlin">lineWidth.sizes</code> with all values set to 0.0).</p><p class="paragraph"><strong>Note:</strong> This is a <strong>beta</strong> release of this feature and may contain bugs or exhibit unexpected behaviour. Related APIs are subject to change without a deprecation process.</p><h4 class="">Parameters</h4><div class="table"><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>line</span><wbr></wbr><span><span>Width</span></span></u></div></span></div><div><div class="title"><p class="paragraph">The width of the polyline depending on the map measure.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>cap</span><wbr></wbr><span><span>Shape</span></span></u></div></span></div><div><div class="title"><p class="paragraph">The cap shape applied to both ends of the polyline.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>color</span><wbr></wbr><span><span>Stops</span></span></u></div></span></div><div><div class="title"><p class="paragraph">List containing color stop values indicating a change of color on a polyline.     Color stops must be in the range of \[0.0, 1.0\].     First color stop value in the list must be 0.0 and last color stop value in the list must be 1.0.     Color stop values must be sorted in ascending order (e.g. 0.0, 0.2, 0.3, 1.0). Duplicate values are not allowed.     Color stops number must be equal to the number of color indices + 1.     Maximum size is 16384 color stops.     An empty list is not allowed.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>color</span><wbr></wbr><span><span>Indices</span></span></u></div></span></div><div><div class="title"><p class="paragraph">List of color indices (from the color list) corresponding to the color stops.     Value range is: \[0, (color list size - 1)\]. Values outside of the range are not allowed.     Number of color indices must be equal to the number of color stop - 1.     Maximum size is 16384 color indices.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span><span>colors</span></span></u></div></span></div><div><div class="title"><p class="paragraph">List of colors.     Maximum size is 1024 colors.     An empty list is not allowed.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>gradient</span><wbr></wbr><span><span>Length</span></span></u></div></span></div><div><div class="title"><p class="paragraph">Multiple color segment gradient length.</p><div class="sample-container"><pre><code class="block lang-kotlin" theme="idea">Colors of two adjacent color segments can be blended to have a nicer visual appeal. Blending produces color
+gradient of specific length which is part of the color segment being blended.
+
+Start of the segment is blended with a color from the previous segment.
+Blending length is specified as a ratio of the smallest color segment length (from the list of color stops).
+E.g. a value of '0.1' means 10% of the length of the smallest segment will be blended with a color from its previous segment.
+For this smallest segment gradient length is applied as-is, for all other segments it is scaled proportionally based on the
+smallest segment's size to other segment size ratio.
+
+Length of '0.0' is the default value which means blending will not be applied.
+Valid value range is \[0.0, 1.0\]. Out of range values are not supported.</code></pre><span class="top-right-position"><span class="copy-icon"></span><div class="copy-popup-wrapper popup-to-left"><span class="copy-popup-icon"></span><span>Content copied to clipboard</span></div></span></div></div></div></div></div></div><h4 class="">Throws</h4><div class="table"><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><a href="../-representation/-instantiation-exception/index.html"><span>Map</span><wbr></wbr><span>Polyline.</span><wbr></wbr><span>Representation.</span><wbr></wbr><span>Instantiation</span><wbr></wbr><span><span>Exception</span></span></a></div></span></div><div><div class="title"><p class="paragraph">In case of invalid input parameters.</p></div></div></div></div></div><hr><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">lineWidth<span class="token operator">: </span><a href="../../-map-measure-dependent-render-size/index.html">MapMeasureDependentRenderSize</a><span class="token punctuation">, </span></span><span class="parameter ">outlineWidth<span class="token operator">: </span><a href="../../-map-measure-dependent-render-size/index.html">MapMeasureDependentRenderSize</a><span class="token punctuation">, </span></span><span class="parameter ">outlineColor<span class="token operator">: </span><a href="../../../com.here.sdk.core/-color/index.html">Color</a><span class="token punctuation">, </span></span><span class="parameter ">capShape<span class="token operator">: </span><a href="../../-line-cap/index.html">LineCap</a><span class="token punctuation">, </span></span><span class="parameter ">colorStops<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter ">colorIndices<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter ">colors<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../../../com.here.sdk.core/-color/index.html">Color</a><span class="token operator">&gt;</span><span class="token punctuation">, </span></span><span class="parameter ">gradientLength<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span></div><p class="paragraph">Creates a representation for a multicolored line with an outline.</p><p class="paragraph">Color segment is defined by color stops. Color stop is specified as a polyline length ratio (0.0 - start of the polyline, 1.0 - end of the polyline). Color stop represents a color change starting at that exact point up until the next color stop.</p><p class="paragraph">Progress color <code class="lang-kotlin">MapPolyline.progressColor</code> overrides any of the multiple color.</p><p class="paragraph">The total width of the polyline is <code class="lang-kotlin">line width + 2 * outline width</code>.</p><p class="paragraph">At map measures smaller than smallest map measure in the <code class="lang-kotlin">lineWidth</code> and <code class="lang-kotlin">outlineWidth</code>, the value is constant and equal to the width given for the smallest map measure in the <code class="lang-kotlin">lineWidth</code> and <code class="lang-kotlin">outlineWidth</code>.</p><p class="paragraph">At map measures bigger than biggest map measure in the <code class="lang-kotlin">lineWidth</code> and <code class="lang-kotlin">outlineWidth</code>, the value is constant and equal to the width given for the biggest map measure in the <code class="lang-kotlin">lineWidth</code> and <code class="lang-kotlin">outlineWidth</code>.</p><p class="paragraph">At map measures between two nearest given map measure is linearly interpolated between width values given for these map measures.</p><p class="paragraph">For <a href="../../-map-measure/-kind/index.html">com.here.sdk.mapview.MapMeasure.Kind</a> only <a href="../../-map-measure/-kind/-z-o-o-m_-l-e-v-e-l/index.html">com.here.sdk.mapview.MapMeasure.Kind.ZOOM_LEVEL</a> is supported.</p><p class="paragraph">For <a href="../../-render-size/-unit/index.html">com.here.sdk.mapview.RenderSize.Unit</a> only <a href="../../-render-size/-unit/-p-i-x-e-l-s/index.html">com.here.sdk.mapview.RenderSize.Unit.PIXELS</a> is supported.</p><p class="paragraph"><code class="lang-kotlin">lineWidth</code> must not be 0 (<code class="lang-kotlin">lineWidth.sizes</code> with all values set to 0.0).</p><p class="paragraph"><strong>Note:</strong> This is a <strong>beta</strong> release of this feature and may contain bugs or exhibit unexpected behaviour. Related APIs are subject to change without a deprecation process.</p><h4 class="">Parameters</h4><div class="table"><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>line</span><wbr></wbr><span><span>Width</span></span></u></div></span></div><div><div class="title"><p class="paragraph">The width of the polyline depending on the map measure.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>outline</span><wbr></wbr><span><span>Width</span></span></u></div></span></div><div><div class="title"><p class="paragraph">The width of the outline on one side of the polyline depending on the map measure.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>outline</span><wbr></wbr><span><span>Color</span></span></u></div></span></div><div><div class="title"><p class="paragraph">The outline color of the polyline.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>cap</span><wbr></wbr><span><span>Shape</span></span></u></div></span></div><div><div class="title"><p class="paragraph">The cap shape applied to both ends of the polyline.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>color</span><wbr></wbr><span><span>Stops</span></span></u></div></span></div><div><div class="title"><p class="paragraph">List containing color stop values indicating a change of color on a polyline.     Color stops must be in the range of \[0.0, 1.0\].     First color stop value in the list must be 0.0 and last color stop value in the list must be 1.0.     Color stop values must be sorted in ascending order (e.g. 0.0, 0.2, 0.3, 1.0). Duplicate values are not allowed.     Color stops number must be equal to the number of color indices + 1.     Maximum size is 16384 color stops.     An empty list is not allowed.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>color</span><wbr></wbr><span><span>Indices</span></span></u></div></span></div><div><div class="title"><p class="paragraph">List of color indices (from the color list) corresponding to the color stops.     Value range is: \[0, (color list size - 1)\]. Values outside of the range are not allowed.     Number of color indices must be equal to the number of color stop - 1.     Maximum size is 16384 color indices.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span><span>colors</span></span></u></div></span></div><div><div class="title"><p class="paragraph">List of colors.     Maximum size is 1024 colors.     An empty list is not allowed.</p></div></div></div></div><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>gradient</span><wbr></wbr><span><span>Length</span></span></u></div></span></div><div><div class="title"><p class="paragraph">Multiple color segment gradient length.</p><div class="sample-container"><pre><code class="block lang-kotlin" theme="idea">Colors of two adjacent color segments can be blended to have a nicer visual appeal. Blending produces color
+gradient of specific length which is part of the color segment being blended.
+
+Start of the segment is blended with a color from the previous segment.
+Blending length is specified as a ratio of the smallest color segment length (from the list of color stops).
+E.g. a value of '0.1' means 10% of the length of the smallest segment will be blended with a color from its previous segment.
+For this smallest segment gradient length is applied as-is, for all other segments it is scaled proportionally based on the
+smallest segment's size to other segment size ratio.
+
+Length of '0.0' is the default value which means blending will not be applied.
+Valid value range is \[0.0, 1.0\]. Out of range values are not supported.</code></pre><span class="top-right-position"><span class="copy-icon"></span><div class="copy-popup-wrapper popup-to-left"><span class="copy-popup-icon"></span><span>Content copied to clipboard</span></div></span></div></div></div></div></div></div><h4 class="">Throws</h4><div class="table"><div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><a href="../-representation/-instantiation-exception/index.html"><span>Map</span><wbr></wbr><span>Polyline.</span><wbr></wbr><span>Representation.</span><wbr></wbr><span>Instantiation</span><wbr></wbr><span><span>Exception</span></span></a></div></span></div><div><div class="title"><p class="paragraph">In case of invalid input parameters.</p></div></div></div></div></div></div></div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

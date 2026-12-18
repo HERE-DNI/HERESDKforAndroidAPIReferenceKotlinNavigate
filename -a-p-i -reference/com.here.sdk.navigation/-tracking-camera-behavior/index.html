@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script>
+<script type="text/javascript" src="../../../scripts/symbol-parameters-wrapper_deferred.js" defer></script>
+<link rel="stylesheet" href="../../../styles/here-overrides.css">
+<meta name="copyright" content="© 2026 HERE Europe B.V."><meta name="html_title" content="HERE SDK for Android - API Reference - Release(Kotlin) Navigate v4.29.0.0 API Reference"><meta name="DC.Document.Id" content="b1ec8374-2ef4-49d2-a4af-83c40e23ad13"><meta name="DC.Document.Name" content="HERE SDK for Android - API Reference - Release(Kotlin) - API Reference"><meta name="DC.Product.Name" content="HERE SDK for Android - API Reference - Release(Kotlin)"><meta name="DC.Product.Version" content="4.29.0.0"><meta name="DC.Creation.Date" content="2026-12-18T14:40:04+00:00"></head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+            <a class="library-name--link" href="../../../index.html">
+                    API Reference
+            </a>
+        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    API Reference
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu">
+<nav class="here-package-index" aria-labelledby="here-package-index-title">
+  <h2 id="here-package-index-title" class="here-package-index__title">Packages</h2>
+  <ul class="here-package-index__list">
+      <li><a href="../../../-a-p-i%20-reference/com.here/index.html">com.here</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.animation/index.html">com.here.sdk.animation</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core/index.html">com.here.sdk.core</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core.engine/index.html">com.here.sdk.core.engine</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core.errors/index.html">com.here.sdk.core.errors</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.core.threading/index.html">com.here.sdk.core.threading</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.electronichorizon/index.html">com.here.sdk.electronichorizon</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.engine/index.html">com.here.sdk.engine</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.ev/index.html">com.here.sdk.ev</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.gestures/index.html">com.here.sdk.gestures</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.location/index.html">com.here.sdk.location</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapdata/index.html">com.here.sdk.mapdata</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapdata.ocm/index.html">com.here.sdk.mapdata.ocm</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.maploader/index.html">com.here.sdk.maploader</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.maploader.remote.connection/index.html">com.here.sdk.maploader.remote.connection</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapmatcher/index.html">com.here.sdk.mapmatcher</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapview/index.html">com.here.sdk.mapview</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapview.datasource/index.html">com.here.sdk.mapview.datasource</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.mapview.mapobject/index.html">com.here.sdk.mapview.mapobject</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.navigation/index.html">com.here.sdk.navigation</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.prefetcher/index.html">com.here.sdk.prefetcher</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.routing/index.html">com.here.sdk.routing</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.search/index.html">com.here.sdk.search</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.traffic/index.html">com.here.sdk.traffic</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.trafficawarenavigation/index.html">com.here.sdk.trafficawarenavigation</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.trafficbroadcast/index.html">com.here.sdk.trafficbroadcast</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.transport/index.html">com.here.sdk.transport</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue/index.html">com.here.sdk.venue</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.control/index.html">com.here.sdk.venue.control</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.data/index.html">com.here.sdk.venue.data</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.routing/index.html">com.here.sdk.venue.routing</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.service/index.html">com.here.sdk.venue.service</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.venue.style/index.html">com.here.sdk.venue.style</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.sdk.warner/index.html">com.here.sdk.warner</a></li>
+      <li><a href="../../../-a-p-i%20-reference/com.here.time/index.html">com.here.time</a></li>
+  </ul>
+</nav>
+</div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="API Reference::com.here.sdk.navigation/TrackingCameraBehavior///PointingToDeclaration//1617540583">
+  <div class="breadcrumbs"><a href="../../../index.html">API Reference</a><span class="delimiter">/</span><a href="../index.html">com.here.sdk.navigation</a><span class="delimiter">/</span><span class="current">TrackingCameraBehavior</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Tracking</span><wbr></wbr><span>Camera</span><wbr></wbr><span><span>Behavior</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">TrackingCameraBehavior</a> : <a href="../../com.here/-native-base/index.html">NativeBase</a>, <a href="../-camera-behavior/index.html">CameraBehavior</a></div><p class="paragraph">Use this class to follow a moving target. The camera smoothly tracks the target’s position while adjusting heading, tilt, and zoom as needed. When tracking starts or resumes, the camera first animates a re-centering transition to align with the target.</p><p class="paragraph"><strong>Note:</strong> This is a <strong>beta</strong> release of this feature and may contain bugs or exhibit unexpected behaviour. Related APIs are subject to change without a deprecation process.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="">Constructors</h2>
+        <div class="table"><a data-name="-673135580%2FConstructors%2F1617540583" anchor-label="TrackingCameraBehavior" id="-673135580%2FConstructors%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-togglable="CONSTRUCTOR" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-tracking-camera-behavior.html"><span>Tracking</span><wbr></wbr><span>Camera</span><wbr></wbr><span><span>Behavior</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-673135580%2FConstructors%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Creates a new instance of this class.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="TYPE">
+        <h2 class="">Types</h2>
+        <div class="table"><a data-name="-1808511249%2FClasslikes%2F1617540583" anchor-label="Companion" id="-1808511249%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-companion/index.html"><span><span>Companion</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1808511249%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">object </span><a href="-companion/index.html">Companion</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1712685701%2FClasslikes%2F1617540583" anchor-label="DynamicSpeedOptions" id="1712685701%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-dynamic-speed-options/index.html"><span>Dynamic</span><wbr></wbr><span>Speed</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1712685701%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-dynamic-speed-options/index.html">DynamicSpeedOptions</a></div><div class="brief "><p class="paragraph">Defines the animation speed of camera attributes, how quickly they move toward their target values. Each attribute is eased toward its target using exponential smoothing.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1654314275%2FClasslikes%2F1617540583" anchor-label="FunctionalRoadClassZoomPolicyOptions" id="1654314275%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-functional-road-class-zoom-policy-options/index.html"><span>Functional</span><wbr></wbr><span>Road</span><wbr></wbr><span>Class</span><wbr></wbr><span>Zoom</span><wbr></wbr><span>Policy</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1654314275%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-functional-road-class-zoom-policy-options/index.html">FunctionalRoadClassZoomPolicyOptions</a></div><div class="brief "><p class="paragraph">Configuration for mapping functional road classes to zoom values. For correct default initialization, use <a href="-companion/default-functional-road-class-zoom-policy-options.html">com.here.sdk.navigation.TrackingCameraBehavior.defaultFunctionalRoadClassZoomPolicyOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1978779211%2FClasslikes%2F1617540583" anchor-label="LookAheadOptions" id="1978779211%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-look-ahead-options/index.html"><span>Look</span><wbr></wbr><span>Ahead</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1978779211%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-look-ahead-options/index.html">LookAheadOptions</a></div><div class="brief "><p class="paragraph">Defines how the look-ahead point is computed. The look-ahead point lies ahead of the vehicle on the route, at a distance of <code class="lang-kotlin">speed * time_in_seconds + min_distance_meters</code>, clamped between <a href="-look-ahead-options/min-distance-meters.html">com.here.sdk.navigation.TrackingCameraBehavior.LookAheadOptions.minDistanceMeters</a> and <a href="-look-ahead-options/max-distance-meters.html">com.here.sdk.navigation.TrackingCameraBehavior.LookAheadOptions.maxDistanceMeters</a>. The camera derives its bearing from the vehicle position toward this point.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-683690879%2FClasslikes%2F1617540583" anchor-label="ManeuverModeConfiguration" id="-683690879%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-maneuver-mode-configuration/index.html"><span>Maneuver</span><wbr></wbr><span>Mode</span><wbr></wbr><span><span>Configuration</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-683690879%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-maneuver-mode-configuration/index.html">ManeuverModeConfiguration</a></div><div class="brief "><p class="paragraph">Configuration that defines how <a href="index.html">com.here.sdk.navigation.TrackingCameraBehavior</a> reacts to nearby maneuvers.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1742468398%2FClasslikes%2F1617540583" anchor-label="ManeuverRule" id="-1742468398%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-maneuver-rule/index.html"><span>Maneuver</span><wbr></wbr><span><span>Rule</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1742468398%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-maneuver-rule/index.html">ManeuverRule</a></div><div class="brief "><p class="paragraph">Defines a single rule that determines how <a href="index.html">com.here.sdk.navigation.TrackingCameraBehavior</a> reacts to nearby maneuvers when the current position matches this rule.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="15353626%2FClasslikes%2F1617540583" anchor-label="ManeuverRuleConfiguration" id="15353626%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-maneuver-rule-configuration/index.html"><span>Maneuver</span><wbr></wbr><span>Rule</span><wbr></wbr><span><span>Configuration</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="15353626%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-maneuver-rule-configuration/index.html">ManeuverRuleConfiguration</a></div><div class="brief "><p class="paragraph">A matched rule configuration holding a target value and the distance thresholds that determine when the rule becomes active around a maneuver point.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-24058446%2FClasslikes%2F1617540583" anchor-label="ManeuverRuleOptions" id="-24058446%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-maneuver-rule-options/index.html"><span>Maneuver</span><wbr></wbr><span>Rule</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-24058446%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-maneuver-rule-options/index.html">ManeuverRuleOptions</a></div><div class="brief "><p class="paragraph">Defines a set of configurations specific to a <a href="-maneuver-rule/index.html">com.here.sdk.navigation.TrackingCameraBehavior.ManeuverRule</a>. When <a href="-maneuver-rule-options/zoom.html">com.here.sdk.navigation.TrackingCameraBehavior.ManeuverRuleOptions.zoom</a> is set, the zoom reacts to the maneuver using its own distance thresholds. When <a href="-maneuver-rule-options/tilt.html">com.here.sdk.navigation.TrackingCameraBehavior.ManeuverRuleOptions.tilt</a> is set, the tilt reacts to the maneuver using its own distance thresholds. Both may be active simultaneously for smooth combined transitions.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-894905678%2FClasslikes%2F1617540583" anchor-label="SpeedBasedTiltEntry" id="-894905678%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-speed-based-tilt-entry/index.html"><span>Speed</span><wbr></wbr><span>Based</span><wbr></wbr><span>Tilt</span><wbr></wbr><span><span>Entry</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-894905678%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-speed-based-tilt-entry/index.html">SpeedBasedTiltEntry</a></div><div class="brief "><p class="paragraph">Definition of single speed-based tilt entry used in <a href="-speed-based-tilt-policy-options/index.html">com.here.sdk.navigation.TrackingCameraBehavior.SpeedBasedTiltPolicyOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1835574184%2FClasslikes%2F1617540583" anchor-label="SpeedBasedTiltPolicyOptions" id="-1835574184%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-speed-based-tilt-policy-options/index.html"><span>Speed</span><wbr></wbr><span>Based</span><wbr></wbr><span>Tilt</span><wbr></wbr><span>Policy</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1835574184%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-speed-based-tilt-policy-options/index.html">SpeedBasedTiltPolicyOptions</a></div><div class="brief "><p class="paragraph">Configuration for the speed-based tilt policy. Tilt is linearly interpolated between <a href="-speed-based-tilt-entry/min-tilt-in-degrees.html">com.here.sdk.navigation.TrackingCameraBehavior.SpeedBasedTiltEntry.minTiltInDegrees</a> and <a href="-speed-based-tilt-entry/max-tilt-in-degrees.html">com.here.sdk.navigation.TrackingCameraBehavior.SpeedBasedTiltEntry.maxTiltInDegrees</a> as speed increases from 0 to <a href="-speed-based-tilt-entry/max-speed-in-meters-per-second.html">com.here.sdk.navigation.TrackingCameraBehavior.SpeedBasedTiltEntry.maxSpeedInMetersPerSecond</a>. Above that speed tilt stays at <a href="-speed-based-tilt-entry/max-tilt-in-degrees.html">com.here.sdk.navigation.TrackingCameraBehavior.SpeedBasedTiltEntry.maxTiltInDegrees</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1861571346%2FClasslikes%2F1617540583" anchor-label="SpeedBasedZoomPolicyOptions" id="-1861571346%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-speed-based-zoom-policy-options/index.html"><span>Speed</span><wbr></wbr><span>Based</span><wbr></wbr><span>Zoom</span><wbr></wbr><span>Policy</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1861571346%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-speed-based-zoom-policy-options/index.html">SpeedBasedZoomPolicyOptions</a></div><div class="brief "><p class="paragraph">Configuration for computing zoom values from speed thresholds defined per road classification. For correct default initialization, use <a href="-companion/default-speed-based-zoom-policy-options.html">com.here.sdk.navigation.TrackingCameraBehavior.defaultSpeedBasedZoomPolicyOptions</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1717183171%2FClasslikes%2F1617540583" anchor-label="SpeedThreshold" id="1717183171%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-speed-threshold/index.html"><span>Speed</span><wbr></wbr><span><span>Threshold</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1717183171%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-speed-threshold/index.html">SpeedThreshold</a></div><div class="brief "><p class="paragraph">Defines a zoom value triggered when the vehicle reaches a specific speed.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-18068040%2FClasslikes%2F1617540583" anchor-label="TiltPolicy" id="-18068040%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-tilt-policy/index.html"><span>Tilt</span><wbr></wbr><span><span>Policy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-18068040%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-tilt-policy/index.html">TiltPolicy</a> : <a href="../../com.here/-native-base/index.html">NativeBase</a></div><div class="brief "><p class="paragraph">Defines tilt behavior in different policy settings.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1762338334%2FClasslikes%2F1617540583" anchor-label="ZoomPolicy" id="-1762338334%2FClasslikes%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-zoom-policy/index.html"><span>Zoom</span><wbr></wbr><span><span>Policy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1762338334%2FClasslikes%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="-zoom-policy/index.html">ZoomPolicy</a> : <a href="../../com.here/-native-base/index.html">NativeBase</a></div><div class="brief "><p class="paragraph">Defines zoom behavior in different policy settings.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="">Properties</h2>
+        <div class="table"><a data-name="249380798%2FProperties%2F1617540583" anchor-label="bearingInDegrees" id="249380798%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="bearing-in-degrees.html"><span>bearing</span><wbr></wbr><span>In</span><wbr></wbr><span><span>Degrees</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="249380798%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="bearing-in-degrees.html">bearingInDegrees</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The camera bearing in degrees. Optional fixed bearing, from true North (0 degrees) in clockwise direction. The valid range is \[0, 360]\. If set, it will prevent the map from rotating to the direction of travel. For example, a value of zero results in "north up" mode. Defaults to <code class="lang-kotlin">null</code>, which means the camera derives the bearing from the <a href="../../com.here.sdk.core/-location/index.html">com.here.sdk.core.Location</a>, so that it points to the direction of travel. If this property is <code class="lang-kotlin">null</code> and the device does not provide bearing, the last known value is used or zero otherwise.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-972181387%2FProperties%2F1617540583" anchor-label="cameraTransitionMode" id="-972181387%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="camera-transition-mode.html"><span>camera</span><wbr></wbr><span>Transition</span><wbr></wbr><span><span>Mode</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-972181387%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">var </span><a href="camera-transition-mode.html">cameraTransitionMode</a><span class="token operator">: </span><a href="../-camera-transition-mode/index.html">CameraTransitionMode</a></div><div class="brief "><p class="paragraph">Defines how the camera starts following the current position when this camera behavior becomes active. Use <a href="../-camera-transition-mode/-i-n-s-t-a-n-t/index.html">com.here.sdk.navigation.CameraTransitionMode.INSTANT</a> to skip the camera animation, for example when returning from a route overview to guidance. The default value is <a href="../-camera-transition-mode/-a-n-i-m-a-t-e-d/index.html">com.here.sdk.navigation.CameraTransitionMode.ANIMATED</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1109895718%2FProperties%2F1617540583" anchor-label="dynamicAnimationSpeed" id="1109895718%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="dynamic-animation-speed.html"><span>dynamic</span><wbr></wbr><span>Animation</span><wbr></wbr><span><span>Speed</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1109895718%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="dynamic-animation-speed.html">dynamicAnimationSpeed</a><span class="token operator">: </span><a href="-dynamic-speed-options/index.html">TrackingCameraBehavior.DynamicSpeedOptions</a></div><div class="brief "><p class="paragraph">The time constant for exponential convergence when a policy uses dynamic animation speed. Controls how quickly tilt and zoom converge to their target values when the active policy uses dynamic animation speed. Lowering the time constant results in more dynamic response, while increasing it makes the response slower. Defaults to 1000 ms.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-393658306%2FProperties%2F1617540583" anchor-label="headingStabilizationThresholdInDegrees" id="-393658306%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="heading-stabilization-threshold-in-degrees.html"><span>heading</span><wbr></wbr><span>Stabilization</span><wbr></wbr><span>Threshold</span><wbr></wbr><span>In</span><wbr></wbr><span><span>Degrees</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-393658306%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="heading-stabilization-threshold-in-degrees.html">headingStabilizationThresholdInDegrees</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief "><p class="paragraph">The heading stabilization threshold in degrees. Minimum angular change required before the heading signal updates. Values below this threshold are filtered out to reduce noise and jitter. Defaults to 5 degrees.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1696981641%2FProperties%2F1617540583" anchor-label="isLookAheadEnabled" id="1696981641%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-look-ahead-enabled.html"><span>is</span><wbr></wbr><span>Look</span><wbr></wbr><span>Ahead</span><wbr></wbr><span><span>Enabled</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1696981641%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="is-look-ahead-enabled.html">isLookAheadEnabled</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Whether look-ahead is enabled. When <code class="lang-kotlin">true</code>, <a href="look-ahead-options.html">com.here.sdk.navigation.TrackingCameraBehavior.lookAheadOptions</a> is set and route guidance is active, the camera bearing points from the vehicle toward the look-ahead point on the route instead of following the vehicle heading. The camera target stays at the vehicle position. While look-ahead is active, maneuver bearing overrides and heading stabilization are not applied. A bearing set via <a href="bearing-in-degrees.html">com.here.sdk.navigation.TrackingCameraBehavior.bearingInDegrees</a> still takes precedence. Without an active route the camera falls back to regular tracking. Defaults to <code class="lang-kotlin">false</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-935189549%2FProperties%2F1617540583" anchor-label="isManeuverDetectionEnabled" id="-935189549%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="is-maneuver-detection-enabled.html"><span>is</span><wbr></wbr><span>Maneuver</span><wbr></wbr><span>Detection</span><wbr></wbr><span><span>Enabled</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-935189549%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="is-maneuver-detection-enabled.html">isManeuverDetectionEnabled</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Whether maneuver detection is enabled. When <code class="lang-kotlin">true</code>, the camera detects adjacent maneuvers and reacts according to the <a href="-maneuver-mode-configuration/index.html">com.here.sdk.navigation.TrackingCameraBehavior.ManeuverModeConfiguration</a> set via <a href="set-maneuver-mode-configuration.html">com.here.sdk.navigation.TrackingCameraBehavior.setManeuverModeConfiguration</a>. A valid <a href="-maneuver-mode-configuration/index.html">com.here.sdk.navigation.TrackingCameraBehavior.ManeuverModeConfiguration</a> must be set for the camera to react. Defaults to <code class="lang-kotlin">false</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1095346454%2FProperties%2F1617540583" anchor-label="lookAheadOptions" id="1095346454%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="look-ahead-options.html"><span>look</span><wbr></wbr><span>Ahead</span><wbr></wbr><span><span>Options</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1095346454%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="look-ahead-options.html">lookAheadOptions</a><span class="token operator">: </span><a href="-look-ahead-options/index.html">TrackingCameraBehavior.LookAheadOptions</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The look-ahead configuration. Defines how far ahead of the vehicle the look-ahead point is placed. Can be set independently of <a href="is-look-ahead-enabled.html">com.here.sdk.navigation.TrackingCameraBehavior.isLookAheadEnabled</a>. Look-ahead has no effect while this is <code class="lang-kotlin">null</code>. Defaults to <code class="lang-kotlin">null</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-207188578%2FProperties%2F1617540583" anchor-label="maxRotationSpeedInDegreesPerSecond" id="-207188578%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="max-rotation-speed-in-degrees-per-second.html"><span>max</span><wbr></wbr><span>Rotation</span><wbr></wbr><span>Speed</span><wbr></wbr><span>In</span><wbr></wbr><span>Degrees</span><wbr></wbr><span>Per</span><wbr></wbr><span><span>Second</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-207188578%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="max-rotation-speed-in-degrees-per-second.html">maxRotationSpeedInDegreesPerSecond</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief "><p class="paragraph">The maximum rotation speed. Maximum bearing rotation speed in degrees per second, limiting how fast the camera turns. Defaults to 60 degrees per second.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1969821625%2FProperties%2F1617540583" anchor-label="normalizedPrincipalPoint" id="1969821625%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="normalized-principal-point.html"><span>normalized</span><wbr></wbr><span>Principal</span><wbr></wbr><span><span>Point</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1969821625%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">var </span><a href="normalized-principal-point.html">normalizedPrincipalPoint</a><span class="token operator">: </span><a href="../../com.here.sdk.core/-anchor2-d/index.html">Anchor2D</a></div><div class="brief "><p class="paragraph">The normalized principal point. Normalized principal point to be used during navigation. Defaults to (0.5, 0.775), which means the camera will use the position slightly at the bottom of the mapview.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="580406482%2FProperties%2F1617540583" anchor-label="principalPointAnimationDuration" id="580406482%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="principal-point-animation-duration.html"><span>principal</span><wbr></wbr><span>Point</span><wbr></wbr><span>Animation</span><wbr></wbr><span><span>Duration</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="580406482%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="principal-point-animation-duration.html">principalPointAnimationDuration</a><span class="token operator">: </span><a href="../../com.here.time/-duration/index.html">Duration</a></div><div class="brief "><p class="paragraph">The duration of principal point animation in milliseconds. If the principal point is changed, the change is animated over this duration. Defaults to 500 milliseconds, or half a second.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-574338109%2FProperties%2F1617540583" anchor-label="tiltInDegrees" id="-574338109%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="tilt-in-degrees.html"><span>tilt</span><wbr></wbr><span>In</span><wbr></wbr><span><span>Degrees</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-574338109%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="tilt-in-degrees.html">tiltInDegrees</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief "><p class="paragraph">The value of camera tilt in degrees. Camera tilt angle relative to the ground plane, in degrees. Defaults to 50.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="2117127107%2FProperties%2F1617540583" anchor-label="tiltPolicy" id="2117127107%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="tilt-policy.html"><span>tilt</span><wbr></wbr><span><span>Policy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2117127107%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="tilt-policy.html">tiltPolicy</a><span class="token operator">: </span><a href="-tilt-policy/index.html">TrackingCameraBehavior.TiltPolicy</a></div><div class="brief "><p class="paragraph">The strategy of computing the tilt angle. Defines the strategy used to compute the tilt angle based on scene heuristics. Defaults to a fixed tilt policy at tilt degrees 45.0.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-823832887%2FProperties%2F1617540583" anchor-label="transitionMaximumDuration" id="-823832887%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="transition-maximum-duration.html"><span>transition</span><wbr></wbr><span>Maximum</span><wbr></wbr><span><span>Duration</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-823832887%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="transition-maximum-duration.html">transitionMaximumDuration</a><span class="token operator">: </span><a href="../../com.here.time/-duration/index.html">Duration</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The maximum duration of camera transitions in milliseconds. When set, transitions are animated: they are eased, and the recenter duration grows with the on-screen distance (zoom change and move of the target coordinates) between <a href="transition-minimum-duration.html">com.here.sdk.navigation.TrackingCameraBehavior.transitionMinimumDuration</a> and this value. When <code class="lang-kotlin">null</code>, transitions use <a href="transition-minimum-duration.html">com.here.sdk.navigation.TrackingCameraBehavior.transitionMinimumDuration</a> as a fixed duration. Defaults to <code class="lang-kotlin">null</code>. Set <a href="transition-minimum-duration.html">com.here.sdk.navigation.TrackingCameraBehavior.transitionMinimumDuration</a> first: a value shorter than the current minimum is ignored. If the minimum is later raised above this value, transitions are still eased but use <a href="transition-minimum-duration.html">com.here.sdk.navigation.TrackingCameraBehavior.transitionMinimumDuration</a> as a fixed duration.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1236462235%2FProperties%2F1617540583" anchor-label="transitionMinimumDuration" id="1236462235%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="transition-minimum-duration.html"><span>transition</span><wbr></wbr><span>Minimum</span><wbr></wbr><span><span>Duration</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1236462235%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="transition-minimum-duration.html">transitionMinimumDuration</a><span class="token operator">: </span><a href="../../com.here.time/-duration/index.html">Duration</a></div><div class="brief "><p class="paragraph">The minimum duration of camera transitions in milliseconds. Transitions are the recenter animations when the camera starts or resumes tracking. Without <a href="transition-maximum-duration.html">com.here.sdk.navigation.TrackingCameraBehavior.transitionMaximumDuration</a>, transitions run linearly over exactly this duration, and a duration of 0 makes them instant. With <a href="transition-maximum-duration.html">com.here.sdk.navigation.TrackingCameraBehavior.transitionMaximumDuration</a>, the duration grows with the on-screen distance of the transition, from this value up to the maximum, and the transition is eased. Defaults to 500 milliseconds, or half a second.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-941073634%2FProperties%2F1617540583" anchor-label="viewRectangle" id="-941073634%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="view-rectangle.html"><span>view</span><wbr></wbr><span><span>Rectangle</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-941073634%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">var </span><a href="view-rectangle.html">viewRectangle</a><span class="token operator">: </span><a href="../../com.here.sdk.core/-rectangle2-d/index.html">Rectangle2D</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The view rectangle for camera updates. Defines a sub-space of the screen that the behavior should consider for camera updates. Using a view rectangle keeps the camera positioning consistent across different screen types and orientations without per-screen principal point adjustments. Defaults to <code class="lang-kotlin">null</code>. If not set, it uses the viewport bounds of the underlying map view.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="607006217%2FProperties%2F1617540583" anchor-label="zoomMeasureKind" id="607006217%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="zoom-measure-kind.html"><span>zoom</span><wbr></wbr><span>Measure</span><wbr></wbr><span><span>Kind</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="607006217%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="zoom-measure-kind.html">zoomMeasureKind</a><span class="token operator">: </span><a href="../../com.here.sdk.mapview/-map-measure/-kind/index.html">MapMeasure.Kind</a></div><div class="brief "><p class="paragraph">The kind of map measure used for zoom representation in the entire configuration. Determines whether values of zoom in the configuration are interpreted as <a href="../../com.here.sdk.mapview/-map-measure/-kind/-z-o-o-m_-l-e-v-e-l/index.html">com.here.sdk.mapview.MapMeasure.Kind.ZOOM_LEVEL</a> or <a href="../../com.here.sdk.mapview/-map-measure/-kind/-d-i-s-t-a-n-c-e_-i-n_-m-e-t-e-r-s/index.html">com.here.sdk.mapview.MapMeasure.Kind.DISTANCE_IN_METERS</a>. Use <a href="set-zoom-measure-kind.html">com.here.sdk.navigation.TrackingCameraBehavior.setZoomMeasureKind</a> to change. <a href="../../com.here.sdk.mapview/-map-measure/-kind/-s-c-a-l-e/index.html">com.here.sdk.mapview.MapMeasure.Kind.SCALE</a> is not supported. Defaults to <a href="../../com.here.sdk.mapview/-map-measure/-kind/-z-o-o-m_-l-e-v-e-l/index.html">com.here.sdk.mapview.MapMeasure.Kind.ZOOM_LEVEL</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="372856813%2FProperties%2F1617540583" anchor-label="zoomPolicy" id="372856813%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="zoom-policy.html"><span>zoom</span><wbr></wbr><span><span>Policy</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="372856813%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="zoom-policy.html">zoomPolicy</a><span class="token operator">: </span><a href="-zoom-policy/index.html">TrackingCameraBehavior.ZoomPolicy</a></div><div class="brief "><p class="paragraph">The strategy of computing the zoom value. Defines the strategy used to compute the zoom value based on scene heuristics. Defaults to a fixed zoom policy at zoom value 19.0.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1421215732%2FProperties%2F1617540583" anchor-label="zoomSpeed" id="1421215732%2FProperties%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="zoom-speed.html"><span>zoom</span><wbr></wbr><span><span>Speed</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1421215732%2FProperties%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="zoom-speed.html">zoomSpeed</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></div><div class="brief "><p class="paragraph">The zoom transition speed in units per second. Speed controlling how quickly the camera transitions between zoom values. The unit depends on the configured zoom measure kind: zoom levels per second when using ZOOM_LEVEL, meters per second when using DISTANCE_IN_METERS. Defaults to 0.5 (zoom levels per second, matching the default ZOOM_LEVEL kind).</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="">Functions</h2>
+        <div class="table"><a data-name="-1886421916%2FFunctions%2F1617540583" anchor-label="flagFixedDurationForNextAnimation" id="-1886421916%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="flag-fixed-duration-for-next-animation.html"><span>flag</span><wbr></wbr><span>Fixed</span><wbr></wbr><span>Duration</span><wbr></wbr><span>For</span><wbr></wbr><span>Next</span><wbr></wbr><span><span>Animation</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1886421916%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">fun </span><a href="flag-fixed-duration-for-next-animation.html"><span class="token function">flagFixedDurationForNextAnimation</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Animates the next property changes, such as tilt, bearing or zoom, over a fixed duration instead of their default speed-based animation. Ignored during recenter.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-35743250%2FFunctions%2F1617540583" anchor-label="getManeuverModeConfiguration" id="-35743250%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-maneuver-mode-configuration.html"><span>get</span><wbr></wbr><span>Maneuver</span><wbr></wbr><span>Mode</span><wbr></wbr><span><span>Configuration</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-35743250%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">fun </span><a href="get-maneuver-mode-configuration.html"><span class="token function">getManeuverModeConfiguration</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="-maneuver-mode-configuration/index.html">TrackingCameraBehavior.ManeuverModeConfiguration</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Gets the current maneuver mode configuration, or <code class="lang-kotlin">null</code> if not set.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-465110056%2FFunctions%2F1617540583" anchor-label="setManeuverModeConfiguration" id="-465110056%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-maneuver-mode-configuration.html"><span>set</span><wbr></wbr><span>Maneuver</span><wbr></wbr><span>Mode</span><wbr></wbr><span><span>Configuration</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-465110056%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">fun </span><a href="set-maneuver-mode-configuration.html"><span class="token function">setManeuverModeConfiguration</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">maneuverModeConfiguration<span class="token operator">: </span><a href="-maneuver-mode-configuration/index.html">TrackingCameraBehavior.ManeuverModeConfiguration</a><span class="token operator">?</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Sets the configuration for camera behavior near maneuvers. Defines how the camera reacts to nearby maneuvers when <a href="is-maneuver-detection-enabled.html">com.here.sdk.navigation.TrackingCameraBehavior.isManeuverDetectionEnabled</a> is <code class="lang-kotlin">true</code>. When set to <code class="lang-kotlin">null</code>, the camera does not react to maneuvers. The configuration must contain at least one rule to be valid. Defaults to <code class="lang-kotlin">null</code>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1951818580%2FFunctions%2F1617540583" anchor-label="setZoomMeasureKind" id="-1951818580%2FFunctions%2F1617540583" data-filterable-set=":modules:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":modules:dokkaHtml/release" data-filterable-set=":modules:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set-zoom-measure-kind.html"><span>set</span><wbr></wbr><span>Zoom</span><wbr></wbr><span>Measure</span><wbr></wbr><span><span>Kind</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1951818580%2FFunctions%2F1617540583"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":modules:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">external </span><span class="token keyword">fun </span><a href="set-zoom-measure-kind.html"><span class="token function">setZoomMeasureKind</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">zoomMeasureKind<span class="token operator">: </span><a href="../../com.here.sdk.mapview/-map-measure/-kind/index.html">MapMeasure.Kind</a><span class="token punctuation">, </span></span><span class="parameter ">zoomSpeed<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-double/index.html">Double</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Sets the zoom measure kind and the zoom speed simultaneously. <a href="../../com.here.sdk.mapview/-map-measure/-kind/-s-c-a-l-e/index.html">com.here.sdk.mapview.MapMeasure.Kind.SCALE</a> is not supported.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2026 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
